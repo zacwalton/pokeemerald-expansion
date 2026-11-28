@@ -1,21 +1,12 @@
 #ifndef GUARD_TEST_H
 #define GUARD_TEST_H
 
+#include "test_result.h"
 #include "test_runner.h"
 
 #define MAX_PROCESSES 32 // See also tools/mgba-rom-test-hydra/main.c
 
-enum TestResult
-{
-    TEST_RESULT_FAIL,
-    TEST_RESULT_PASS,
-    TEST_RESULT_ASSUMPTION_FAIL,
-    TEST_RESULT_INVALID,
-    TEST_RESULT_ERROR,
-    TEST_RESULT_TIMEOUT,
-    TEST_RESULT_CRASH,
-    TEST_RESULT_TODO,
-};
+
 
 struct TestRunner
 {
@@ -75,7 +66,6 @@ void CB2_TestRunner(void);
 
 void Test_ExpectedResult(enum TestResult);
 void Test_ExpectLeaks(bool32);
-void Test_ExitWithResult(enum TestResult, u32 stopLine, const char *fmt, ...);
 u32 SourceLine(u32 sourceLineOffset);
 u32 SourceLineOffset(u32 sourceLine);
 

@@ -1439,6 +1439,7 @@ static const struct SpriteFrameImage sPicTable_CaveDust[] =
     overworld_frame(gFieldEffectObjectPic_CaveDust, 2, 2, 2),
     overworld_frame(gFieldEffectObjectPic_CaveDust, 2, 2, 3),
 };
+
 const struct SpriteTemplate gFieldEffectObjectTemplate_CaveDust = {
     .tileTag = 0xFFFF,
     .paletteTag = FLDEFF_PAL_TAG_CAVE_DUST,
@@ -1451,3 +1452,41 @@ const struct SpriteTemplate gFieldEffectObjectTemplate_CaveDust = {
 
 const struct SpritePalette gSpritePalette_CaveDust = {gFieldEffectObjectPalette_CaveDust, FLDEFF_PAL_TAG_CAVE_DUST};
 
+static const struct SpriteFrameImage sPicTable_ShinySparkle[] = {
+    overworld_frame(gFieldEffectObjectPic_ShinySparkle, 2, 4, 0),
+    overworld_frame(gFieldEffectObjectPic_ShinySparkle, 2, 4, 1),
+    overworld_frame(gFieldEffectObjectPic_ShinySparkle, 2, 4, 2),
+    overworld_frame(gFieldEffectObjectPic_ShinySparkle, 2, 4, 3),
+    overworld_frame(gFieldEffectObjectPic_ShinySparkle, 2, 4, 4),
+    overworld_frame(gFieldEffectObjectPic_ShinySparkle, 2, 4, 5),
+    overworld_frame(gFieldEffectObjectPic_ShinySparkle, 2, 4, 6),
+    overworld_frame(gFieldEffectObjectPic_ShinySparkle, 2, 4, 7),
+};
+
+static const union AnimCmd sAnim_ShinySparkle[] =
+{
+    ANIMCMD_FRAME(0, 4),
+    ANIMCMD_FRAME(1, 4),
+    ANIMCMD_FRAME(2, 4),
+    ANIMCMD_FRAME(3, 6),
+    ANIMCMD_FRAME(4, 6),
+    ANIMCMD_FRAME(5, 4),
+    ANIMCMD_FRAME(6, 4),
+    ANIMCMD_FRAME(7, 4),
+    ANIMCMD_END,
+};
+
+static const union AnimCmd *const sAnimTable_ShinySparkle[] =
+{
+    sAnim_ShinySparkle,
+};
+
+const struct SpriteTemplate gFieldEffectObjectTemplate_ShinySparkle = {
+    .tileTag = TAG_NONE,
+    .paletteTag = FLDEFF_PAL_TAG_GENERAL_0,
+    .oam = &gObjectEventBaseOam_16x32,
+    .anims = sAnimTable_ShinySparkle,
+    .images = sPicTable_ShinySparkle,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = UpdateBubblesFieldEffect,
+};

@@ -3,7 +3,6 @@
 #include "berry_powder.h"
 #include "fake_rtc.h"
 #include "follower_npc.h"
-#include "followmon.h"
 #include "item.h"
 #include "load_save.h"
 #include "main.h"
@@ -15,6 +14,7 @@
 #include "script_pokemon_util.h"
 #include "trainer_hill.h"
 #include "gba/flash_internal.h"
+#include "wild_encounter_ow.h"
 #include "decoration_inventory.h"
 #include "agb_flash.h"
 #include "event_data.h"
@@ -206,9 +206,6 @@ void SaveObjectEvents(void)
     int i;
     u16 graphicsId;
 
-    // Temporary fix until we reduce followmon data size 
-    // and include it in the save
-    RemoveAllFollowMonObjects();
     for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
     {
         gSaveBlock1Ptr->objectEvents[i] = gObjectEvents[i];
@@ -246,6 +243,7 @@ void LoadObjectEvents(void)
             gObjectEvents[i].graphicsId & OBJ_EVENT_MON)
             gObjectEvents[i].active = TRUE;
     }
+    SetMinimumOWESpawnTimer();
 }
 
 void CopyPartyAndObjectsToSave(void)

@@ -20,7 +20,6 @@
 #include "field_specials.h"
 #include "fldeff_misc.h"
 #include "follower_npc.h"
-#include "followmon.h"
 #include "item_menu.h"
 #include "link.h"
 #include "match_call.h"
@@ -39,12 +38,14 @@
 #include "trainer_hill.h"
 #include "vs_seeker.h"
 #include "wild_encounter.h"
+#include "wild_encounter_ow.h"
 #include "constants/abilities.h"
 #include "constants/event_bg.h"
 #include "constants/event_objects.h"
 #include "constants/field_poison.h"
 #include "constants/field_burn.h"
 #include "constants/harvestable_item.h"
+#include "constants/layouts.h"
 #include "constants/map_types.h"
 #include "constants/metatile_behaviors.h"
 #include "constants/party_menu.h"
@@ -189,11 +190,6 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     if (TryRunOnFrameMapScript() == TRUE)
         return TRUE;
 
-    if(FollowMon_ProcessMonInteraction() == TRUE)
-    {
-        return TRUE;
-    }
-
     if (PokeRide_ProcessInput() == TRUE)
     {
         return TRUE;
@@ -205,6 +201,7 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     {
         IncrementGameStat(GAME_STAT_STEPS);
         IncrementBirthIslandRockStepCount();
+        DespawnAllOverworldWildEncounters(OWE_GENERATED, WILD_CHECK_REPEL);
         if (TryStartStepBasedScript(&position, metatileBehavior, playerDirection) == TRUE)
             return TRUE;
     }
@@ -438,12 +435,12 @@ static const u8 *GetInteractedObjectEventScript(struct MapPosition *position, u8
     gSpecialVar_LastTalked = gObjectEvents[objectEventId].localId;
     gSpecialVar_Facing = direction;
 
-    if (FollowMon_IsMonObject(&gObjectEvents[objectEventId]))
-         script = InteractWithDynamicWildFollowMon;
-    else if (InTrainerHill() == TRUE)
+    if (InTrainerHill() == TRUE)
         script = GetTrainerHillTrainerScript();
     else if (PlayerHasFollowerNPC() && objectEventId == GetFollowerNPCObjectId())
         script = GetFollowerNPCScriptPointer();
+    else if (IsOverworldWildEncounter(&gObjectEvents[objectEventId], OWE_ANY))
+        script = GetOverworlWildEncounterScript(objectEventId);
     else
         script = GetObjectEventScriptPointerByObjectEventId(objectEventId);
 
@@ -968,9 +965,26 @@ void RestartWildEncounterImmunitySteps(void)
     sWildEncounterImmunitySteps = 0;
 }
 
-static bool8 CheckStandardWildEncounter(u16 metatileBehavior)
+static bool32 ShouldDisableRandomEncounters(void)
 {
     if (FlagGet(OW_FLAG_NO_ENCOUNTER))
+        return TRUE;
+
+    if (!WE_VANILLA_RANDOM && WE_OW_ENCOUNTERS)
+    {
+        if (gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS && !WE_OWE_BATTLE_PIKE)
+            return FALSE;
+
+        if (gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_FLOOR && !WE_OWE_BATTLE_PYRAMID)
+            return FALSE;
+    }
+
+    return !WE_VANILLA_RANDOM;
+}
+
+static bool8 CheckStandardWildEncounter(u16 metatileBehavior)
+{
+    if (ShouldDisableRandomEncounters())
         return FALSE;
 
     if (sWildEncounterImmunitySteps < 4)

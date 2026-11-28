@@ -18,6 +18,7 @@
   - [How to use the Testing System](tutorials/how_to_testing_system.md)
   - [How to add new Trainer Slides](tutorials/how_to_new_trainer_slide.md)
   - [Day/Night System FAQ](tutorials/dns.md)
+  - [How to use Overworld Wild Encounters](tutorials/how_to_overworld_wild_encounters.md)
 - [Changelog](./CHANGELOG.md)
     - [1.12.x]()
         - [Version 1.12.0](changelogs/1.12.x/1.12.0.md)

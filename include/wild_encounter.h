@@ -1,9 +1,9 @@
 #ifndef GUARD_WILD_ENCOUNTER_H
 #define GUARD_WILD_ENCOUNTER_H
 
-#include "followmon.h"
 #include "rtc.h"
 #include "constants/wild_encounter.h"
+#include "wild_encounter_ow.h"
 
 #define HEADER_NONE 0xFFFF
 
@@ -57,8 +57,11 @@ extern const struct WildPokemonHeader gWildMonHeaders[];
 extern bool8 gIsFishingEncounter;
 extern bool8 gIsSurfingEncounter;
 extern u8 gChainFishingDexNavStreak;
+extern const struct WildPokemonHeader gBattlePikeWildMonHeaders[];
+extern const struct WildPokemonHeader gBattlePyramidWildMonHeaders[];
+extern const struct WildPokemon gWildFeebas;
 
-bool8 GenerateFollowMon(struct FollowMon *followMon, bool8 inWater);
+u8 ChooseWildMonLevel(const struct WildPokemon *wildPokemon, u8 wildMonIndex, enum WildPokemonArea area);
 void DisableWildEncounters(bool8 disabled);
 u8 PickWildMonNature(void);
 bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior);
@@ -68,11 +71,18 @@ void FishingWildEncounter(u8 rod);
 u16 GetLocalWildMon(bool8 *isWaterMon);
 u16 GetLocalWaterMon(void);
 bool8 UpdateRepelCounter(void);
+bool8 IsWildLevelAllowedByRepel(u8 wildLevel);
+bool8 IsAbilityAllowingEncounter(u8 level);
 bool8 TryDoDoubleWildBattle(void);
 bool8 StandardWildEncounter_Debug(void);
 u32 CalculateChainFishingShinyRolls(void);
 void CreateWildMon(u16 species, u8 level);
+bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPokemonArea area, u8 flags);
+bool8 SetUpMassOutbreakEncounter(u8 flags);
+bool8 DoMassOutbreakEncounterTest(void);
+bool8 AreLegendariesInSootopolisPreventingEncounters(void);
 u16 GetCurrentMapWildMonHeaderId(void);
+bool8 CheckFeebasAtCoords(s16 x, s16 y);
 u8 ChooseWildMonIndex_Land(void);
 //u8 ChooseWildMonIndex_WaterRock(void);
 u8 ChooseWildMonIndex_Water(void);

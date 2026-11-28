@@ -8,6 +8,8 @@
 #include "metatile_behavior.h"
 #include "overworld.h"
 #include "sound.h"
+#include "wild_encounter.h"
+#include "wild_encounter_ow.h"
 #include "constants/map_types.h"
 #include "constants/songs.h"
 

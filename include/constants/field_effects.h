@@ -85,6 +85,7 @@
 #define FLDEFF_CAVE_DUST                 80
 #define FLDEFF_DEFOG			 	 	 81
 #define FLDEFF_USE_REVEAL		 	 	 82
+#define FLDEFF_OW_ENCOUNTER_SPAWN_ANIM   83
 
 #define FLDEFFOBJ_SHADOW_S              0
 #define FLDEFFOBJ_SHADOW_M              1
@@ -129,6 +130,7 @@
 #define FLDEFFOBJ_ROCK_CLIMB_BLOB       40
 #define FLDEFFOBJ_ROCK_CLIMB_DUST       41
 #define FLDEFFOBJ_CAVE_DUST             42
+#define FLDEFFOBJ_SHINY_SPARKLE         43
 
 
 #define FLDEFF_PAL_TAG_CUT_GRASS          0x1000
