@@ -419,9 +419,10 @@ bool8 PokeRide_ProcessInput()
              && (sPokeRideInfo[GetMonData(&gPlayerParty[GetFollowerMonIndex()], MON_DATA_SPECIES)].flags & POKERIDE_FLAG_CAN_RIDE)
              && (GetMonData(&gPlayerParty[GetFollowerMonIndex()], MON_DATA_FRIENDSHIP) >= 10))
             {
-                RemoveFollowingPokemon();
+                ScriptContext_SetupScript(EventScript_Follower_WalkToPlayer);
+                //RemoveFollowingPokemon();
 
-                GetOnOffPokeRide();
+                //GetOnOffPokeRide();
                 sPokeRideBHoldTimer = 0;
                 sPokeRideBWasPressed = FALSE;
                 sPokeRideBShortPress = FALSE;

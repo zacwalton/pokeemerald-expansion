@@ -2910,3 +2910,8 @@
 	.2byte \localId
 	.endm
 
+	@remove follower mon without playing pokeball anim
+	.macro removefollowermon
+	callnative RemoveFollowingPokemon
+	.endm
+

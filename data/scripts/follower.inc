@@ -28,6 +28,85 @@ gText_FollowerAskToRide::
 gText_FollowerInteract::
 	.string "Interact$"
 
+Movement_JumpOnRideDown:
+	jump_in_place_down
+	step_end
+
+Movement_JumpOnRideUp:
+	jump_in_place_up
+	step_end
+
+Movement_JumpOnRideLeft:
+	jump_in_place_left
+	step_end
+
+Movement_JumpOnRideRight:
+	jump_in_place_right
+	step_end
+
+EventScript_Follower_WalkToPlayer::
+	lockall
+    specialvar VAR_0x8006, GetPlayerFacingDirection
+    switch VAR_0x8006
+    case DIR_NORTH, EventScript_JumpOnRideUp
+    case DIR_EAST, EventScript_JumpOnRideRight
+    case DIR_SOUTH, EventScript_JumpOnRideDown
+    case DIR_WEST, EventScript_JumpOnRideLeft
+    releaseall
+	end
+
+EventScript_JumpOnRideUp:
+	lockall
+    applymovement OBJ_EVENT_ID_FOLLOWER, Common_Movement_WalkDown
+    waitmovement 0
+    applymovement OBJ_EVENT_ID_PLAYER, Movement_JumpOnRideUp
+    applymovement OBJ_EVENT_ID_FOLLOWER, Common_Movement_FaceUp
+    waitmovement 0
+	removefollowermon
+	activateridemon
+	delay 10
+    releaseall
+	end
+
+EventScript_JumpOnRideRight:
+	lockall
+    applymovement OBJ_EVENT_ID_FOLLOWER, Common_Movement_WalkLeft
+    waitmovement 0
+    applymovement OBJ_EVENT_ID_PLAYER, Movement_JumpOnRideRight
+    applymovement OBJ_EVENT_ID_FOLLOWER, Common_Movement_FaceRight
+    waitmovement 0
+	removefollowermon
+	activateridemon
+	delay 10
+    releaseall
+	end
+
+EventScript_JumpOnRideDown:
+	lockall
+    applymovement OBJ_EVENT_ID_FOLLOWER, Common_Movement_WalkUp
+    waitmovement 0
+    applymovement OBJ_EVENT_ID_PLAYER, Movement_JumpOnRideDown
+    applymovement OBJ_EVENT_ID_FOLLOWER, Common_Movement_FaceDown
+    waitmovement 0
+	removefollowermon
+	activateridemon
+	delay 10
+    releaseall
+	end
+
+EventScript_JumpOnRideLeft:
+	lockall
+    applymovement OBJ_EVENT_ID_FOLLOWER, Common_Movement_WalkRight
+    waitmovement 0
+    applymovement OBJ_EVENT_ID_PLAYER, Movement_JumpOnRideLeft
+    applymovement OBJ_EVENT_ID_FOLLOWER, Common_Movement_FaceLeft
+    waitmovement 0
+	removefollowermon
+	activateridemon
+	delay 10
+    releaseall
+	end
+
 EventScript_Follower::
 	lock
 	bufferlivemonnickname 0
@@ -70,15 +149,13 @@ EventScript_Follower_AskToRide_Happy:
 	compare VAR_RESULT, 150
 	goto_if_ge EventScript_Follower_AskToRide_Thrilled
 	msgbox gText_FollowerHappyToRide, MSGBOX_DEFAULT
-	hidefollower
-	activateridemon
+	goto EventScript_Follower_WalkToPlayer
 	releaseall
 	end
 	
 EventScript_Follower_AskToRide_Thrilled:
 	msgbox gText_FollowerThrilledToRide, MSGBOX_DEFAULT
-	hidefollower
-	activateridemon
+	goto EventScript_Follower_WalkToPlayer
 	releaseall
 	end
 

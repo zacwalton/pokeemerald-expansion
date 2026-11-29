@@ -702,4 +702,6 @@ extern const u8 EventScript_MovedTooFast[];
 extern const u8 Eventscript_Harvest_Tile[];
 extern const u8 EventScript_UseReveal_Kecleon[];
 extern const u8 EventScript_UseReveal_Mimikyu[];
+
+extern const u8 EventScript_Follower_WalkToPlayer[];
 #endif // GUARD_EVENT_SCRIPTS_H
