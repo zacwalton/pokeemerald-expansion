@@ -43,7 +43,7 @@ EventScript_FollowerEnd::
 	end
 
 EventScript_Follower_Dialogue:
-	dynmultichoice 0, 0, FALSE, 2, 0, DYN_MULTICHOICE_CB_NONE, gText_FollowerAskToRide, gText_FollowerInteract 
+	dynmultichoice 20, 8, FALSE, 2, 0, DYN_MULTICHOICE_CB_NONE, gText_FollowerAskToRide, gText_FollowerInteract 
 	switch VAR_RESULT
 	case 0, EventScript_Follower_AskToRide
 	case 1, EventScript_Follower_Continue
@@ -53,14 +53,14 @@ EventScript_Follower_Dialogue:
 EventScript_Follower_AskToRide:
 	playfirstmoncry
 	checkfollowerfriendship
-	compare VAR_RESULT, 60
+	compare VAR_RESULT, 6
 	goto_if_ge EventScript_Follower_AskToRide_Indifferent
 	msgbox gText_FollowerRejectToRide, MSGBOX_DEFAULT
 	releaseall
 	end
 
 EventScript_Follower_AskToRide_Indifferent:
-	compare VAR_RESULT, 100
+	compare VAR_RESULT, 10
 	goto_if_ge EventScript_Follower_AskToRide_Happy
 	msgbox gText_FollowerIgnoreToRide, MSGBOX_DEFAULT
 	releaseall

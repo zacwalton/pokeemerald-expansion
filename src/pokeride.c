@@ -360,6 +360,13 @@ static void PokeRideUpdateBButton(void)
         sPokeRideBLongHold = FALSE;
         sPokeRideBLongHoldFired = FALSE;
     }
+    if (JOY_HELD(DPAD_DOWN) || JOY_HELD(DPAD_LEFT) || JOY_HELD(DPAD_RIGHT) || JOY_HELD(DPAD_UP))
+    {
+        sPokeRideBHoldTimer = 0;
+        sPokeRideBWasPressed = FALSE;
+        sPokeRideBLongHold = FALSE;
+        sPokeRideBLongHoldFired = FALSE;
+    }
 }
 
 bool8 PokeRide_ProcessInput()
@@ -368,7 +375,7 @@ bool8 PokeRide_ProcessInput()
     {
         PokeRideUpdateBButton();
 
-        if (sPokeRideBShortPress)
+        if (sPokeRideBShortPress && !(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_FORCED_MOVE) && (gPlayerAvatar.tileTransitionState == T_NOT_MOVING))
         {
             GetOnOffPokeRide();
             StartPokeRideUnmountFieldEffect();
@@ -402,6 +409,26 @@ bool8 PokeRide_ProcessInput()
                 PlaySE(SE_FAILURE);
             }
         }*/
+    }
+    else if (JOY_HELD(B_BUTTON))
+    {
+        PokeRideUpdateBButton();
+        if (sPokeRideBLongHold)
+        {
+            if ((CheckObjectGraphicsInFrontOfPlayer(GetMonGraphicsId(&gPlayerParty[GetFollowerMonIndex()])) == TRUE)
+             && (sPokeRideInfo[GetMonData(&gPlayerParty[GetFollowerMonIndex()], MON_DATA_SPECIES)].flags & POKERIDE_FLAG_CAN_RIDE)
+             && (GetMonData(&gPlayerParty[GetFollowerMonIndex()], MON_DATA_FRIENDSHIP) >= 10))
+            {
+                RemoveFollowingPokemon();
+
+                GetOnOffPokeRide();
+                sPokeRideBHoldTimer = 0;
+                sPokeRideBWasPressed = FALSE;
+                sPokeRideBShortPress = FALSE;
+                sPokeRideBLongHold = FALSE;
+                sPokeRideBLongHoldFired = TRUE;
+             }
+        }
     }
 
     // Never block input from here
