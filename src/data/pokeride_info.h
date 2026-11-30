@@ -788,7 +788,7 @@ static const struct PokeRideInfo sPokeRideInfo[NUM_SPECIES] =
     },
     [SPECIES_DODRIO] =
     {
-        .flags = POKERIDE_FLAG_CAN_RIDE | POKERIDE_FLAG_CAN_FLY,
+        .flags = POKERIDE_FLAG_CAN_RIDE,
         .rideSpeed = 3,
         .spriteInfo =
         {
@@ -2597,7 +2597,7 @@ static const struct PokeRideInfo sPokeRideInfo[NUM_SPECIES] =
                 .playerY=-8,
                 .monX=0,
                 .monY=-12,
-                .playerRendersInFront=FALSE,
+                .playerRendersInFront=TRUE,
             },
             [POKERIDE_SPRITE_SIDE] =
             {
@@ -3050,7 +3050,7 @@ static const struct PokeRideInfo sPokeRideInfo[NUM_SPECIES] =
     },
     [SPECIES_SCIZOR] =
     {
-        .flags = POKERIDE_FLAG_CAN_RIDE | POKERIDE_FLAG_CAN_JUMP | POKERIDE_FLAG_CAN_FLY | POKERIDE_FLAG_CAN_CUT,
+        .flags = POKERIDE_FLAG_CAN_RIDE | POKERIDE_FLAG_CAN_JUMP | POKERIDE_FLAG_CAN_CUT,
         .spriteInfo =
         {
             [POKERIDE_SPRITE_UP] =
@@ -5208,7 +5208,7 @@ static const struct PokeRideInfo sPokeRideInfo[NUM_SPECIES] =
     },
     [SPECIES_GLISCOR] =
     {
-        .flags = POKERIDE_FLAG_CAN_RIDE | POKERIDE_FLAG_CAN_JUMP | POKERIDE_FLAG_CAN_FLY | POKERIDE_FLAG_CAN_CUT,
+        .flags = POKERIDE_FLAG_CAN_RIDE | POKERIDE_FLAG_CAN_JUMP | POKERIDE_FLAG_CAN_CUT,
         .rideSpeed = 3,
         .spriteInfo =
         {
@@ -6926,7 +6926,7 @@ static const struct PokeRideInfo sPokeRideInfo[NUM_SPECIES] =
     },
     [SPECIES_EELEKTROSS] =
     {
-        .flags = POKERIDE_FLAG_CAN_RIDE | POKERIDE_FLAG_CAN_FLY,
+        .flags = POKERIDE_FLAG_CAN_RIDE,
         .spriteInfo =
         {
             [POKERIDE_SPRITE_UP] =
@@ -10111,7 +10111,7 @@ static const struct PokeRideInfo sPokeRideInfo[NUM_SPECIES] =
     },
     [SPECIES_FLAPPLE] =
     {
-        .flags = POKERIDE_FLAG_CAN_RIDE | POKERIDE_FLAG_CAN_FLY,
+        //.flags = POKERIDE_FLAG_CAN_RIDE | POKERIDE_FLAG_CAN_FLY,
         .spriteInfo =
         {
             [POKERIDE_SPRITE_UP] =
@@ -10297,7 +10297,7 @@ static const struct PokeRideInfo sPokeRideInfo[NUM_SPECIES] =
     },
     [SPECIES_HATTERENE] =
     {
-        .flags = POKERIDE_FLAG_CAN_RIDE | POKERIDE_FLAG_CAN_FLY,
+        .flags = POKERIDE_FLAG_CAN_RIDE,
         .spriteInfo =
         {
             [POKERIDE_SPRITE_UP] =
@@ -10390,7 +10390,7 @@ static const struct PokeRideInfo sPokeRideInfo[NUM_SPECIES] =
     },
     [SPECIES_RUNERIGUS] =
     {
-        .flags = POKERIDE_FLAG_CAN_RIDE | POKERIDE_FLAG_CAN_FLY | POKERIDE_FLAG_CAN_PUSH,
+        .flags = POKERIDE_FLAG_CAN_RIDE | POKERIDE_FLAG_CAN_PUSH,
         .spriteInfo =
         {
             [POKERIDE_SPRITE_UP] =
