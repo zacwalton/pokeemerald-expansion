@@ -390,6 +390,7 @@ void DoWhiteOut(void)
 void Overworld_ResetStateAfterFly(void)
 {
     ResetInitialPlayerAvatarState();
+    VarSet(VAR_PLAYER_AVATAR_BIKE, VAR_PLAYER_AVATAR_BIKE_NONE);
     FlagClear(FLAG_SYS_CYCLING_ROAD);
     FlagClear(FLAG_SYS_CRUISE_MODE);
     FlagClear(FLAG_SYS_SAFARI_MODE);
@@ -403,6 +404,7 @@ void Overworld_ResetStateAfterFly(void)
 void Overworld_ResetStateAfterTeleport(void)
 {
     ResetInitialPlayerAvatarState();
+    VarSet(VAR_PLAYER_AVATAR_BIKE, VAR_PLAYER_AVATAR_BIKE_NONE);
     FlagClear(FLAG_SYS_CYCLING_ROAD);
     FlagClear(FLAG_SYS_CRUISE_MODE);
     FlagClear(FLAG_SYS_SAFARI_MODE);
@@ -417,6 +419,7 @@ void Overworld_ResetStateAfterTeleport(void)
 void Overworld_ResetStateAfterDigEscRope(void)
 {
     ResetInitialPlayerAvatarState();
+    VarSet(VAR_PLAYER_AVATAR_BIKE, VAR_PLAYER_AVATAR_BIKE_NONE);
     FlagClear(FLAG_SYS_CYCLING_ROAD);
     FlagClear(FLAG_SYS_CRUISE_MODE);
     FlagClear(FLAG_SYS_SAFARI_MODE);
@@ -457,6 +460,7 @@ void Overworld_ResetBattleFlagsAndVars(void)
 static void Overworld_ResetStateAfterWhiteOut(void)
 {
     ResetInitialPlayerAvatarState();
+    VarSet(VAR_PLAYER_AVATAR_BIKE, VAR_PLAYER_AVATAR_BIKE_NONE);
     FlagClear(FLAG_SYS_CYCLING_ROAD);
     FlagClear(FLAG_SYS_CRUISE_MODE);
     FlagClear(FLAG_SYS_SAFARI_MODE);
@@ -976,7 +980,6 @@ void ResetInitialPlayerAvatarState(void)
 {
     sInitialPlayerAvatarState.direction = DIR_SOUTH;
     sInitialPlayerAvatarState.transitionFlags = PLAYER_AVATAR_FLAG_ON_FOOT;
-    VarSet(VAR_PLAYER_AVATAR_BIKE, VAR_PLAYER_AVATAR_BIKE_NONE);
 }
 
 void StoreInitialPlayerAvatarState(void)
@@ -985,6 +988,8 @@ void StoreInitialPlayerAvatarState(void)
 
     if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_BIKE) && VarGet(VAR_PLAYER_AVATAR_BIKE) != VAR_PLAYER_AVATAR_BIKE_NONE)
         sInitialPlayerAvatarState.transitionFlags = PLAYER_AVATAR_FLAG_BIKE;
+    else if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_RIDING))
+        sInitialPlayerAvatarState.transitionFlags = PLAYER_AVATAR_FLAG_RIDING;
     else if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING))
         sInitialPlayerAvatarState.transitionFlags = PLAYER_AVATAR_FLAG_SURFING;
     else if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_UNDERWATER))
@@ -1017,6 +1022,8 @@ static u8 GetAdjustedInitialTransitionFlags(struct InitialPlayerAvatarState *pla
         return PLAYER_AVATAR_FLAG_ON_FOOT;
     else if (playerStruct->transitionFlags == PLAYER_AVATAR_FLAG_BIKE && VarGet(VAR_PLAYER_AVATAR_BIKE) != VAR_PLAYER_AVATAR_BIKE_NONE)
         return PLAYER_AVATAR_FLAG_BIKE;
+    else if (playerStruct->transitionFlags == PLAYER_AVATAR_FLAG_RIDING)
+        return PLAYER_AVATAR_FLAG_RIDING;
     else
         return PLAYER_AVATAR_FLAG_ON_FOOT;
 }
@@ -2634,6 +2641,7 @@ static void InitObjectEventsLocal(void)
     InitPlayerAvatar(x, y, player->direction, gSaveBlock2Ptr->playerGender);
     SetPlayerAvatarTransitionFlags(player->transitionFlags);
     ResetInitialPlayerAvatarState();
+    PokeRide_ResetSprites();
     TrySpawnObjectEvents(0, 0);
     FollowerNPC_HandleSprite();
     UpdateFollowingPokemon();

@@ -1173,6 +1173,14 @@ static void DoPlayerAvatarTransition(void)
     if (flags & PLAYER_AVATAR_FLAG_RIDING)
         sPlayerAvatarTransitionFuncs[PLAYER_AVATAR_STATE_RIDING](&gObjectEvents[gPlayerAvatar.objectEventId]);
 
+    else if (flags & PLAYER_AVATAR_FLAG_BIKE)
+    {
+        if (VarGet(VAR_PLAYER_AVATAR_BIKE) == VAR_PLAYER_AVATAR_BIKE_ACRO)
+            sPlayerAvatarTransitionFuncs[PLAYER_AVATAR_STATE_ACRO_BIKE](&gObjectEvents[gPlayerAvatar.objectEventId]);
+        if (VarGet(VAR_PLAYER_AVATAR_BIKE) == VAR_PLAYER_AVATAR_BIKE_MACH)
+            sPlayerAvatarTransitionFuncs[PLAYER_AVATAR_STATE_MACH_BIKE](&gObjectEvents[gPlayerAvatar.objectEventId]);
+    }
+
     else if (flags != 0)
     {
         for (i = 0; i < ARRAY_COUNT(sPlayerAvatarTransitionFuncs); i++, flags >>= 1)
@@ -1201,6 +1209,7 @@ static void PlayerAvatarTransition_Normal(struct ObjectEvent *objEvent)
 
 static void PlayerAvatarTransition_MachBike(struct ObjectEvent *objEvent)
 {
+    //VarSet(VAR_PLAYER_AVATAR_BIKE, VAR_PLAYER_AVATAR_BIKE_MACH);
     ObjectEventSetGraphicsId(objEvent, GetPlayerAvatarGraphicsIdByStateId(PLAYER_AVATAR_STATE_MACH_BIKE));
     ObjectEventTurn(objEvent, objEvent->movementDirection);
     SetPlayerAvatarStateMask(PLAYER_AVATAR_FLAG_BIKE);
@@ -1209,6 +1218,7 @@ static void PlayerAvatarTransition_MachBike(struct ObjectEvent *objEvent)
 
 static void PlayerAvatarTransition_AcroBike(struct ObjectEvent *objEvent)
 {
+    //VarSet(VAR_PLAYER_AVATAR_BIKE, VAR_PLAYER_AVATAR_BIKE_ACRO);
     ObjectEventSetGraphicsId(objEvent, GetPlayerAvatarGraphicsIdByStateId(PLAYER_AVATAR_STATE_ACRO_BIKE));
     ObjectEventTurn(objEvent, objEvent->movementDirection);
     SetPlayerAvatarStateMask(PLAYER_AVATAR_FLAG_BIKE);
