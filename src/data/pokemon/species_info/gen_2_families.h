@@ -1869,6 +1869,13 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
             gOverworldPalette_Xatu,
             gShinyOverworldPalette_Xatu
         )
+        OVERWORLD_FLYING(
+            sPicTable_XatuFlying,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
         OVERWORLD_FEMALE(
             sPicTable_XatuF,
             SIZE_32x32,
@@ -3777,6 +3784,13 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
             sAnimTable_Following,
             gOverworldPalette_Honchkrow,
             gShinyOverworldPalette_Honchkrow
+        )
+        OVERWORLD_FLYING(
+            sPicTable_HonchkrowFlying,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
         )
         .levelUpLearnset = sHonchkrowLevelUpLearnset,
         .teachableLearnset = sHonchkrowTeachableLearnset,

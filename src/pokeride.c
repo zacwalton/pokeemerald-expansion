@@ -105,6 +105,7 @@ static bool16 sPokeRideBShortPress;
 static bool16 sPokeRideBLongHold;
 static bool16 sPokeRideBLongHoldFired;
 static void PokeRideUpdateBButton(void);
+static void RefreshRideMonSprite(void);
 
 #include "data/pokeride_info.h"
 
@@ -199,13 +200,14 @@ static u8 CreateObjectGraphicsSpriteInObjectEventSpace(u16 graphicsId, void (*ca
     u8 spriteId;
     struct Sprite *sprite;
     const struct ObjectEventGraphicsInfo *graphicsInfo;
+    bool16 isFlying = sPokeRideData.rideObject.state.flyingState;
 
-    graphicsInfo = GetObjectEventGraphicsInfo(graphicsId);
+    graphicsInfo = GetPokeRideObjectEventGraphicsInfo(graphicsId, isFlying);
     x += MAP_OFFSET;
     y += MAP_OFFSET;
     SetSpritePosToOffsetMapCoords(&x, &y, 8, 16);
 
-    spriteId = CreateObjectGraphicsSprite(graphicsId, callback, x, y, subpriority);
+    spriteId = CreatePokeRideObjectGraphicsSprite(graphicsId, callback, x, y, subpriority, isFlying);
     if (spriteId != MAX_SPRITES)
     {
         sprite = &gSprites[spriteId];
@@ -1022,6 +1024,8 @@ static void PlayerOnRideMonNotMoving(u8 direction, u16 newKeys, u16 heldKeys)
             }
 
             sPokeRideData.rideObject.state.flyingState = desiredFlyState;
+            RefreshRideMonSprite();
+
             PlaySE(sPokeRideData.rideObject.state.flyingState ? SE_M_FLY : SE_M_WING_ATTACK);
         }
         else if (PokeRide_CanRideCut())
@@ -1336,3 +1340,13 @@ void FollowerSpeciesCanRide(void)
         gSpecialVar_Result = FALSE;
 }
 
+//Hacky function to destroy and redraw ridemon sprite, used to handle flying overworlds
+static void RefreshRideMonSprite(void)
+{
+    if (sPokeRideData.rideObject.monSpriteId != SPRITE_NONE)
+    {
+        DestroySpriteAndFreeResources(&gSprites[sPokeRideData.rideObject.monSpriteId]);
+        sPokeRideData.rideObject.monSpriteId = SPRITE_NONE;
+        UpdateRideMonSprites(&sPokeRideData.rideObject);
+    }
+}

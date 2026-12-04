@@ -42,6 +42,9 @@ static const struct SpriteFrameImage sPicTable_Charmeleon[] = {
 static const struct SpriteFrameImage sPicTable_Charizard[] = {
     overworld_ascending_frames(gObjectEventPic_Charizard, 4, 4),
 };
+static const struct SpriteFrameImage sPicTable_CharizardFlying[] = {
+    overworld_ascending_frames(gObjectEventPic_CharizardFlying, 4, 4),
+};
 #if OW_BATTLE_ONLY_FORMS
 #if P_MEGA_EVOLUTIONS
 static const struct SpriteFrameImage sPicTable_CharizardMegaX[] = {
@@ -551,6 +554,9 @@ static const struct SpriteFrameImage sPicTable_KadabraF[] = {
 #endif //P_GENDER_DIFFERENCES
 static const struct SpriteFrameImage sPicTable_Alakazam[] = {
     overworld_ascending_frames(gObjectEventPic_Alakazam, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_AlakazamFlying[] = {
+    overworld_ascending_frames(gObjectEventPic_AlakazamFlying, 4, 4),
 };
 #if P_GENDER_DIFFERENCES
 static const struct SpriteFrameImage sPicTable_AlakazamF[] = {
@@ -1372,6 +1378,9 @@ static const struct SpriteFrameImage sPicTable_Dragonite[] = {
 static const struct SpriteFrameImage sPicTable_Mewtwo[] = {
     overworld_ascending_frames(gObjectEventPic_Mewtwo, 4, 4),
 };
+static const struct SpriteFrameImage sPicTable_MewtwoFlying[] = {
+    overworld_ascending_frames(gObjectEventPic_MewtwoFlying, 4, 4),
+};
 #if OW_BATTLE_ONLY_FORMS
 #if P_MEGA_EVOLUTIONS
 static const struct SpriteFrameImage sPicTable_MewtwoMegaX[] = {
@@ -1511,6 +1520,9 @@ static const struct SpriteFrameImage sPicTable_Natu[] = {
 };
 static const struct SpriteFrameImage sPicTable_Xatu[] = {
     overworld_ascending_frames(gObjectEventPic_Xatu, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_XatuFlying[] = {
+    overworld_ascending_frames(gObjectEventPic_XatuFlying, 4, 4),
 };
 #if P_GENDER_DIFFERENCES
 static const struct SpriteFrameImage sPicTable_XatuF[] = {
@@ -1660,6 +1672,9 @@ static const struct SpriteFrameImage sPicTable_MurkrowF[] = {
 #if P_GEN_4_CROSS_EVOS
 static const struct SpriteFrameImage sPicTable_Honchkrow[] = {
     overworld_ascending_frames(gObjectEventPic_Honchkrow, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_HonchkrowFlying[] = {
+    overworld_ascending_frames(gObjectEventPic_HonchkrowFlying, 4, 4),
 };
 #endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_MURKROW
@@ -2842,6 +2857,9 @@ static const struct SpriteFrameImage sPicTable_Dusknoir[] = {
 static const struct SpriteFrameImage sPicTable_Tropius[] = {
     overworld_ascending_frames(gObjectEventPic_Tropius, 4, 4),
 };
+static const struct SpriteFrameImage sPicTable_TropiusFlying[] = {
+    overworld_ascending_frames(gObjectEventPic_TropiusFlying, 4, 4),
+};
 #endif //P_FAMILY_TROPIUS
 
 #if P_FAMILY_CHIMECHO
@@ -2941,6 +2959,9 @@ static const struct SpriteFrameImage sPicTable_Shelgon[] = {
 static const struct SpriteFrameImage sPicTable_Salamence[] = {
     overworld_ascending_frames(gObjectEventPic_Salamence, 4, 4),
 };
+static const struct SpriteFrameImage sPicTable_SalamenceFlying[] = {
+    overworld_ascending_frames(gObjectEventPic_SalamenceFlying, 4, 4),
+};
 #if OW_BATTLE_ONLY_FORMS
 #if P_MEGA_EVOLUTIONS
 static const struct SpriteFrameImage sPicTable_SalamenceMega[] = {
@@ -2959,6 +2980,9 @@ static const struct SpriteFrameImage sPicTable_Metang[] = {
 };
 static const struct SpriteFrameImage sPicTable_Metagross[] = {
     overworld_ascending_frames(gObjectEventPic_Metagross, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_MetagrossFlying[] = {
+    overworld_ascending_frames(gObjectEventPic_MetagrossFlying, 4, 4),
 };
 #if OW_BATTLE_ONLY_FORMS
 #if P_MEGA_EVOLUTIONS
@@ -3564,6 +3588,9 @@ static const struct SpriteFrameImage sPicTable_Azelf[] = {
 static const struct SpriteFrameImage sPicTable_Dialga[] = {
     overworld_ascending_frames(gObjectEventPic_Dialga, 8, 8),
 };
+static const struct SpriteFrameImage sPicTable_DialgaFlying[] = {
+    overworld_ascending_frames(gObjectEventPic_DialgaFlying, 8, 8),
+};
 static const struct SpriteFrameImage sPicTable_DialgaOrigin[] = {
     overworld_ascending_frames(gObjectEventPic_DialgaOrigin, 8, 8),
 };
@@ -3572,6 +3599,9 @@ static const struct SpriteFrameImage sPicTable_DialgaOrigin[] = {
 #if P_FAMILY_PALKIA
 static const struct SpriteFrameImage sPicTable_Palkia[] = {
     overworld_ascending_frames(gObjectEventPic_Palkia, 8, 8),
+};
+static const struct SpriteFrameImage sPicTable_PalkiaFlying[] = {
+    overworld_ascending_frames(gObjectEventPic_PalkiaFlying, 8, 8),
 };
 static const struct SpriteFrameImage sPicTable_PalkiaOrigin[] = {
     overworld_ascending_frames(gObjectEventPic_PalkiaOrigin, 8, 8),
@@ -4366,6 +4396,9 @@ static const struct SpriteFrameImage sPicTable_Golett[] = {
 };
 static const struct SpriteFrameImage sPicTable_Golurk[] = {
     overworld_ascending_frames(gObjectEventPic_Golurk, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_GolurkFlying[] = {
+    overworld_ascending_frames(gObjectEventPic_GolurkFlying, 4, 4),
 };
 #endif //P_FAMILY_GOLETT
 

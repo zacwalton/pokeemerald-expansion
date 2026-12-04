@@ -6450,6 +6450,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
             gOverworldPalette_Dialga,
             gShinyOverworldPalette_Dialga
         )
+        OVERWORLD_FLYING(
+            sPicTable_DialgaFlying,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
         .isLegendary = TRUE,
         .isFrontierBanned = TRUE,
         .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,
@@ -6598,6 +6605,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
             sAnimTable_Following,
             gOverworldPalette_Palkia,
             gShinyOverworldPalette_Palkia
+        )
+        OVERWORLD_FLYING(
+            sPicTable_PalkiaFlying,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
         )
         .isLegendary = TRUE,
         .isFrontierBanned = TRUE,
