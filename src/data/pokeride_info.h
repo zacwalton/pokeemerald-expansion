@@ -13091,25 +13091,25 @@ static const struct PokeRideInfo sPokeRideInfo[NUM_SPECIES] =
             [POKERIDE_SPRITE_UP] =
             {
                 .playerX=0,
-                .playerY=-8,
+                .playerY=-13,
                 .monX=0,
-                .monY=0,
+                .monY=-14,
                 .playerRendersInFront=TRUE,
             },
             [POKERIDE_SPRITE_DOWN] =
             {
                 .playerX=0,
-                .playerY=-9,
+                .playerY=-14,
                 .monX=0,
-                .monY=0,
+                .monY=-15,
                 .playerRendersInFront=TRUE,
             },
             [POKERIDE_SPRITE_SIDE] =
             {
-                .playerX=-2,
-                .playerY=-9,
-                .monX=1,
-                .monY=0,
+                .playerX=0,
+                .playerY=-17,
+                .monX=2,
+                .monY=-15,
                 .playerRendersInFront=TRUE,
             },
         }

@@ -6480,7 +6480,7 @@ static const struct SpriteFrameImage sPicTable_Cetoddle[] = {
     overworld_ascending_frames(gObjectEventPic_Cetoddle, 4, 4),
 };
 static const struct SpriteFrameImage sPicTable_Cetitan[] = {
-    overworld_ascending_frames(gObjectEventPic_Cetitan, 4, 4),
+    overworld_ascending_frames(gObjectEventPic_Cetitan, 8, 8),
 };
 #endif //P_FAMILY_CETODDLE
 

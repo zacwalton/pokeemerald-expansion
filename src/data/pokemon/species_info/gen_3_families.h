@@ -6718,7 +6718,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         OVERWORLD(
             sPicTable_Wailord,
             SIZE_64x64,
-            SHADOW_SIZE_M,
+            SHADOW_SIZE_L,
             TRACKS_NONE,
             sAnimTable_Following,
             gOverworldPalette_Wailord,
@@ -12573,7 +12573,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         OVERWORLD(
             sPicTable_Kyogre,
             SIZE_64x64,
-            SHADOW_SIZE_M,
+            SHADOW_SIZE_L,
             TRACKS_NONE,
             sAnimTable_Following,
             gOverworldPalette_Kyogre,

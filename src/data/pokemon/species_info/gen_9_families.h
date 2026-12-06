@@ -4960,8 +4960,8 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         FOOTPRINT(Cetitan)
         OVERWORLD(
             sPicTable_Cetitan,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
+            SIZE_64x64,
+            SHADOW_SIZE_L,
             TRACKS_FOOT,
             sAnimTable_Following,
             gOverworldPalette_Cetitan,
