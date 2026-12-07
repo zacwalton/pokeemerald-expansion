@@ -37,13 +37,17 @@ struct RideablePokemon
 #include "data/object_events/surfable/surfable_pokemon_templates.h"
 
 static EWRAM_DATA u16 sCurrentSurfMon = {0};
+static bool16 sFreezeSurfBlob = FALSE;
 
 static u16 GetSurfMonSpecies(void)
 {
     u8 i;
 	u16 species;
 	
-	i = VarGet(VAR_SURF_MON_SLOT);
+	i = gSaveBlock1Ptr->rideMonIndex;
+    if (i > PARTY_SIZE)
+        return SPECIES_NONE;
+
 	species = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES);
     return species;
 }
@@ -66,7 +70,7 @@ static void LoadSurfOverworldPalette(void)
 {
     u8 i;
 
-    i = VarGet(VAR_SURF_MON_SLOT);
+    i = gSaveBlock1Ptr->rideMonIndex;
 
     if (IsMonShiny(&gPlayerParty[i]) == TRUE)
         LoadSpritePalette(&sSurfablePokemonShinyPalettes[sCurrentSurfMon]);
@@ -143,7 +147,7 @@ static void UpdateSurfMonOverlay(struct Sprite *sprite)
     linkedSprite = &gSprites[playerObj->spriteId];
 	
     // Fix for Fishing whilst surfing having overlay sprite "bob" up and down appropriately, unfortunately breaks proper "jump" onto Surfing Pokemon - Needs further investigation to fix.
-	if (VarGet(VAR_FREEZESURFBLOB) == 1)
+	if (GetFreezeSurfBlob())
 	{
 		SynchroniseSurfAnim(playerObj, sprite);
 		SynchroniseSurfPosition(playerObj, sprite);
@@ -170,3 +174,12 @@ static void UpdateSurfMonOverlay(struct Sprite *sprite)
         DestroySprite(sprite);
 }
 
+void SetFreezeSurfBlob(bool16 state)
+{
+    sFreezeSurfBlob = state;
+}
+
+bool16 GetFreezeSurfBlob(void)
+{
+    return sFreezeSurfBlob;
+}

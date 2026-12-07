@@ -1181,6 +1181,9 @@ struct SaveBlock1
     /*0x3???*/ struct WaldaPhrase waldaPhrase;
     // sizeof: 0x3???
     u8 rivalName[PLAYER_NAME_LENGTH + 1];
+    u8 rideMonIndex:3;
+    u8 diveMonIndex:3;
+    u8 rideMonUnused:2;
 };
 
 extern struct SaveBlock1 *gSaveBlock1Ptr;

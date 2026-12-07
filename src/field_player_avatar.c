@@ -864,7 +864,7 @@ static void PlayerNotOnBikeMoving(u8 direction, u16 heldKeys)
     gPlayerAvatar.creeping = FALSE;
     if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_SURFING)
     {
-    u8 surfMon = VarGet(VAR_SURF_MON_SLOT);
+    u8 surfMon = gSaveBlock1Ptr->rideMonIndex;
     u8 surfSpeed = gSpeciesInfo[GetMonData(&gPlayerParty[surfMon], MON_DATA_SPECIES)].surfSpeed;
 
 	if (FlagGet(DN_FLAG_SEARCHING) && (heldKeys & A_BUTTON))

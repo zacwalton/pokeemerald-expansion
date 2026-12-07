@@ -29,6 +29,7 @@
 #include "random.h"
 #include "script.h"
 #include "sound.h"
+#include "surfable.h"
 #include "sprite.h"
 #include "task.h"
 #include "trainer_pokemon_sprites.h"
@@ -3292,7 +3293,7 @@ u8 FldEff_UseSurf(void)
 {
     u8 taskId = CreateTask(Task_SurfFieldEffect, 0xff);
     gTasks[taskId].tMonId = gFieldEffectArguments[0];
-	VarSet(VAR_SURF_MON_SLOT, gFieldEffectArguments[0]);
+	gSaveBlock1Ptr->rideMonIndex = gFieldEffectArguments[0];
 	DoFieldMoveFriendshipChance(&gPlayerParty[gFieldEffectArguments[0]]);
     Overworld_ClearSavedMusic();
     Overworld_ChangeMusicTo(MUS_SURF);
@@ -3314,7 +3315,7 @@ static void Task_SurfFieldEffect(u8 taskId)
 
 static void SurfFieldEffect_Init(struct Task *task)
 {
-	VarSet(VAR_FREEZESURFBLOB, 1);
+	SetFreezeSurfBlob(TRUE);
     LockPlayerFieldControls();
     FreezeObjectEvents();
     // Put follower into pokeball before using Surf
@@ -3374,7 +3375,7 @@ static void SurfFieldEffect_End(struct Task *task)
     struct ObjectEvent *objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
     struct ObjectEvent *followerObject = GetFollowerObject();
 	
-	if (gSpeciesInfo[GetMonData(&gPlayerParty[VarGet(VAR_SURF_MON_SLOT)], MON_DATA_SPECIES)].surfApplyWet)
+	if (gSpeciesInfo[GetMonData(&gPlayerParty[gSaveBlock1Ptr->rideMonIndex], MON_DATA_SPECIES)].surfApplyWet)
 		VarSet(VAR_WET_STEP_COUNTER, 25);
 	
     if (ObjectEventClearHeldMovementIfFinished(objectEvent))
@@ -3387,7 +3388,7 @@ static void SurfFieldEffect_End(struct Task *task)
         SetSurfBlob_BobState(objectEvent->fieldEffectSpriteId, BOB_PLAYER_AND_MON);
         UnfreezeObjectEvents();
         UnlockPlayerFieldControls();
-		VarSet(VAR_FREEZESURFBLOB, 0);
+		SetFreezeSurfBlob(FALSE);
         FieldEffectActiveListRemove(FLDEFF_USE_SURF);
         FieldEffectActiveListRemove(FLDEFF_USE_WHIRLPOOL);
         FieldEffectActiveListRemove(FLDEFF_USE_LAVA);
@@ -4625,7 +4626,7 @@ u8 FldEff_UseLava(void)
 {
     u8 taskId = CreateTask(Task_SurfFieldEffect, 0xff);
     gTasks[taskId].tMonId = gFieldEffectArguments[0];
-	VarSet(VAR_SURF_MON_SLOT, gFieldEffectArguments[0]);
+	gSaveBlock1Ptr->rideMonIndex = gFieldEffectArguments[0];
 	DoFieldMoveFriendshipChance(&gPlayerParty[gFieldEffectArguments[0]]);
     Overworld_ClearSavedMusic();
     Overworld_ChangeMusicTo(MUS_MT_PYRE);
@@ -4637,7 +4638,7 @@ u8 FldEff_UseSludge(void)
 {
     u8 taskId = CreateTask(Task_SurfFieldEffect, 0xff);
     gTasks[taskId].tMonId = gFieldEffectArguments[0];
-	VarSet(VAR_SURF_MON_SLOT, gFieldEffectArguments[0]);
+	gSaveBlock1Ptr->rideMonIndex = gFieldEffectArguments[0];
 	DoFieldMoveFriendshipChance(&gPlayerParty[gFieldEffectArguments[0]]);
     Overworld_ClearSavedMusic();
     Overworld_ChangeMusicTo(MUS_MT_PYRE);
