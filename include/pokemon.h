@@ -500,6 +500,7 @@ struct SpeciesInfo /*0xC4*/
 #if OW_POKEMON_OBJECT_EVENTS
     struct ObjectEventGraphicsInfo overworldData;
     struct ObjectEventGraphicsInfo overworldDataFlying;
+    struct ObjectEventGraphicsInfo overworldDataSurfing;
 #if P_GENDER_DIFFERENCES
     struct ObjectEventGraphicsInfo overworldDataFemale;
 #endif //P_GENDER_DIFFERENCES

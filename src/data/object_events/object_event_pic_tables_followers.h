@@ -72,6 +72,9 @@ static const struct SpriteFrameImage sPicTable_Wartortle[] = {
 static const struct SpriteFrameImage sPicTable_Blastoise[] = {
     overworld_ascending_frames(gObjectEventPic_Blastoise, 4, 4),
 };
+static const struct SpriteFrameImage sPicTable_BlastoiseSurfing[] = {
+    overworld_ascending_frames(gObjectEventPic_BlastoiseSurfing, 4, 4),
+};
 #if OW_BATTLE_ONLY_FORMS
 #if P_MEGA_EVOLUTIONS
 static const struct SpriteFrameImage sPicTable_BlastoiseMega[] = {
@@ -2334,6 +2337,9 @@ static const struct SpriteFrameImage sPicTable_Wingull[] = {
 };
 static const struct SpriteFrameImage sPicTable_Pelipper[] = {
     overworld_ascending_frames(gObjectEventPic_Pelipper, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_PelipperSurfing[] = {
+    overworld_ascending_frames(gObjectEventPic_PelipperSurfing, 4, 4),
 };
 #endif //P_FAMILY_WINGULL
 

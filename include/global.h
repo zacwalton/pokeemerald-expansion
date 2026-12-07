@@ -239,6 +239,7 @@ struct PokeRide
     u16 desiredMonGfxId;    // Desired mon graphicsId
     u8 flyingHeight:6;
     bool8 flyingState:1;
+    bool8 swimmingState:1;
 };
 
 struct SaveBlock3

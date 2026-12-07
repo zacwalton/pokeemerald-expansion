@@ -73,6 +73,9 @@
 #define OVERWORLD_FLYING(objEventPic, _size, shadow, _tracks, _anims, ...)                          \
     .overworldDataFlying = OVERWORLD_DATA(objEventPic, _size, shadow, _tracks, _anims),             \
 
+#define OVERWORLD_SURFING(objEventPic, _size, shadow, _tracks, _anims, ...)                          \
+    .overworldDataSurfing = OVERWORLD_DATA(objEventPic, _size, shadow, _tracks, _anims),             \
+
 #if P_GENDER_DIFFERENCES
 #define OVERWORLD_FEMALE(objEventPic, _size, shadow, _tracks, _anims, ...)                          \
     .overworldDataFemale = OVERWORLD_DATA(objEventPic, _size, shadow, _tracks, _anims),             \

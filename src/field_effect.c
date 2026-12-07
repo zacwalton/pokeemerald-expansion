@@ -4355,20 +4355,20 @@ static u8 CreateRockClimbBlob(void)
     switch (GetPlayerFacingDirection())
     {
     case DIR_SOUTH:
-        spriteId = CreateObjectGraphicsSprite(graphicsId, UpdateClimbBlobFieldEffect, gFieldEffectArguments[0], gFieldEffectArguments[1], 8);
+        spriteId = CreateObjectGraphicsSprite(graphicsId, UpdateClimbBlobFieldEffect, gFieldEffectArguments[0], gFieldEffectArguments[1], 8, 0);
         StartSpriteAnim(&gSprites[spriteId], ANIM_STD_GO_SOUTH);
         break;
     case DIR_EAST:
-        spriteId = CreateObjectGraphicsSprite(graphicsId, UpdateClimbBlobFieldEffect, gFieldEffectArguments[0], gFieldEffectArguments[1], 0x96);
+        spriteId = CreateObjectGraphicsSprite(graphicsId, UpdateClimbBlobFieldEffect, gFieldEffectArguments[0], gFieldEffectArguments[1], 0x96, 0);
         StartSpriteAnim(&gSprites[spriteId], ANIM_STD_GO_EAST);
         break;
     case DIR_WEST:
-        spriteId = CreateObjectGraphicsSprite(graphicsId, UpdateClimbBlobFieldEffect, gFieldEffectArguments[0], gFieldEffectArguments[1], 0x96);
+        spriteId = CreateObjectGraphicsSprite(graphicsId, UpdateClimbBlobFieldEffect, gFieldEffectArguments[0], gFieldEffectArguments[1], 0x96, 0);
         StartSpriteAnim(&gSprites[spriteId], ANIM_STD_GO_WEST);
         break;
     default:
     case DIR_NORTH:
-        spriteId = CreateObjectGraphicsSprite(graphicsId, UpdateClimbBlobFieldEffect, gFieldEffectArguments[0], gFieldEffectArguments[1], 0x96);
+        spriteId = CreateObjectGraphicsSprite(graphicsId, UpdateClimbBlobFieldEffect, gFieldEffectArguments[0], gFieldEffectArguments[1], 0x96, 0);
         StartSpriteAnim(&gSprites[spriteId], ANIM_STD_GO_NORTH);
         break;
     }

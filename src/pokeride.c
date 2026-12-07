@@ -135,6 +135,7 @@ static void ResetRideObject(struct PokeRideObjectEvent* rideObject)
     rideObject->state.desiredMonGfxId = SPECIES_NONE;
     rideObject->state.flyingState = 0;
     rideObject->state.flyingHeight = 0;
+    rideObject->state.swimmingState = 0;
 }
 
 
@@ -200,14 +201,20 @@ static u8 CreateObjectGraphicsSpriteInObjectEventSpace(u16 graphicsId, void (*ca
     u8 spriteId;
     struct Sprite *sprite;
     const struct ObjectEventGraphicsInfo *graphicsInfo;
-    bool16 isFlying = sPokeRideData.rideObject.state.flyingState;
+    u16 movementState;
+    if (sPokeRideData.rideObject.state.flyingState)
+        movementState = MOVEMENTSTATE_FLYING;
+    else if (sPokeRideData.rideObject.state.swimmingState)
+        movementState = MOVEMENTSTATE_SURFING;
+    else
+        movementState = 0;
 
-    graphicsInfo = GetPokeRideObjectEventGraphicsInfo(graphicsId, isFlying);
+    graphicsInfo = GetObjectEventGraphicsInfo(graphicsId, movementState);
     x += MAP_OFFSET;
     y += MAP_OFFSET;
     SetSpritePosToOffsetMapCoords(&x, &y, 8, 16);
 
-    spriteId = CreatePokeRideObjectGraphicsSprite(graphicsId, callback, x, y, subpriority, isFlying);
+    spriteId = CreateObjectGraphicsSprite(graphicsId, callback, x, y, subpriority, movementState);
     if (spriteId != MAX_SPRITES)
     {
         sprite = &gSprites[spriteId];
@@ -1088,7 +1095,13 @@ static void PlayerOnRideMonMoving(u8 direction, u16 newKeys, u16 heldKeys)
 
             if (collision == COLLISION_START_SWIMMING || collision == COLLISION_STOP_SWIMMING)
             {
+                if (collision == COLLISION_START_SWIMMING)
+                    sPokeRideData.rideObject.state.swimmingState = TRUE;
+                else if (collision == COLLISION_STOP_SWIMMING)
+                    sPokeRideData.rideObject.state.swimmingState = FALSE;
+                
                 PlayerJumpLedgeShort(direction);
+                RefreshRideMonSprite();
             }
             else if (collision == COLLISION_LEDGE_JUMP)
             {
@@ -1100,7 +1113,6 @@ static void PlayerOnRideMonMoving(u8 direction, u16 newKeys, u16 heldKeys)
                 if (adjustedCollision > 3)
                     PlayerOnRideMonCollide(direction);
             }
-
             return;
         }
 

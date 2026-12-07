@@ -1190,7 +1190,7 @@ static u32 GetNumberOfSpawnAnimTiles(s32 x, s32 y)
 static bool32 CheckCanLoadOWE_Tiles(u16 speciesId, bool32 isFemale, bool32 isShiny, s32 x, s32 y)
 {
     u32 graphicsId = GetGraphicsIdForMon(speciesId, isShiny, isFemale);
-    const struct ObjectEventGraphicsInfo *graphicsInfo = GetObjectEventGraphicsInfo(graphicsId);
+    const struct ObjectEventGraphicsInfo *graphicsInfo = GetObjectEventGraphicsInfo(graphicsId, 0);
     u32 tileCount = graphicsInfo->size / TILE_SIZE_4BPP;
     if (OW_GFX_COMPRESS)
     {
