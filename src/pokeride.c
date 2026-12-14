@@ -21,6 +21,7 @@
 #include "constants/field_effects.h"
 #include "constants/layouts.h"
 #include "constants/songs.h"
+#include "config/overworld.h"
 
 enum
 {
@@ -424,9 +425,10 @@ bool8 PokeRide_ProcessInput()
         PokeRideUpdateBButton();
         if (sPokeRideBLongHold)
         {
-            if ((CheckObjectGraphicsInFrontOfPlayer(GetMonGraphicsId(&gPlayerParty[GetFollowerMonIndex()])) == TRUE)
-             && (sPokeRideInfo[GetMonData(&gPlayerParty[GetFollowerMonIndex()], MON_DATA_SPECIES)].flags & POKERIDE_FLAG_CAN_RIDE)
-             && (GetMonData(&gPlayerParty[GetFollowerMonIndex()], MON_DATA_FRIENDSHIP) >= 10))
+            struct Pokemon *mon = &gPlayerParty[GetFollowerMonIndex()];
+            if ((CheckObjectGraphicsInFrontOfPlayer(GetMonGraphicsId(mon)) == TRUE)
+             && (sPokeRideInfo[GetMonData(mon, MON_DATA_SPECIES)].flags & POKERIDE_FLAG_CAN_RIDE)
+             && (GetMonData(mon, MON_DATA_FRIENDSHIP) >= OW_POKERIDE_FRIENDSHIP_REQ))
             {
                 ScriptContext_SetupScript(EventScript_Follower_WalkToPlayer);
                 //RemoveFollowingPokemon();
