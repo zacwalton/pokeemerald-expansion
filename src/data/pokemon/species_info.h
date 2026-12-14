@@ -76,12 +76,21 @@
 #define OVERWORLD_SURFING(objEventPic, _size, shadow, _tracks, _anims, ...)                          \
     .overworldDataSurfing = OVERWORLD_DATA(objEventPic, _size, shadow, _tracks, _anims),             \
 
+#define OVERWORLD_SURFING_OVERLAY(_anims)                                                            \
+    .overworldAnimsSurfingOverlay = _anims,                                                            \
+
 #if P_GENDER_DIFFERENCES
 #define OVERWORLD_FEMALE(objEventPic, _size, shadow, _tracks, _anims, ...)                          \
     .overworldDataFemale = OVERWORLD_DATA(objEventPic, _size, shadow, _tracks, _anims),             \
     OVERWORLD_PAL_FEMALE(__VA_ARGS__)
+
+#define OVERWORLD_SURFING_FEMALE(objEventPic, _size, shadow, _tracks, _anims, ...)                          \
+    .overworldDataSurfingFemale = OVERWORLD_DATA(objEventPic, _size, shadow, _tracks, _anims),             \
+
 #else
+
 #define OVERWORLD_FEMALE(...)
+#define OVERWORLD_SURFING_FEMALE(...)
 #endif //P_GENDER_DIFFERENCES
 
 #else

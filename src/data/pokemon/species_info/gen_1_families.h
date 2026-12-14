@@ -856,6 +856,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Squirtle,
             gShinyOverworldPalette_Squirtle
         )
+        OVERWORLD_SURFING(
+            sPicTable_SquirtleSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sSquirtleLevelUpLearnset,
         .teachableLearnset = sSquirtleTeachableLearnset,
         .eggMoveLearnset = sSquirtleEggMoveLearnset,
@@ -927,6 +935,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Wartortle,
             gShinyOverworldPalette_Wartortle
         )
+        OVERWORLD_SURFING(
+            sPicTable_WartortleSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sWartortleLevelUpLearnset,
         .teachableLearnset = sWartortleTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_BLASTOISE}),
@@ -1011,6 +1027,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             TRACKS_NONE,
             sAnimTable_Following,
         )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sBlastoiseLevelUpLearnset,
         .teachableLearnset = sBlastoiseTeachableLearnset,
         .formSpeciesIdTable = sBlastoiseFormSpeciesIdTable,
@@ -2808,6 +2825,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Pichu,
             gShinyOverworldPalette_Pichu
         )
+        OVERWORLD_SURFING(
+            sPicTable_PichuSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sPichuLevelUpLearnset,
         .teachableLearnset = sPichuTeachableLearnset,
         .eggMoveLearnset = sPichuEggMoveLearnset,
@@ -2966,6 +2991,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Pikachu,
             gShinyOverworldPalette_Pikachu
         )
+        OVERWORLD_SURFING(
+            sPicTable_PikachuSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         OVERWORLD_FEMALE(
             sPicTable_PikachuF,
             SIZE_32x32,
@@ -3972,6 +4005,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Raichu,
             gShinyOverworldPalette_Raichu
         )
+        OVERWORLD_SURFING(
+            sPicTable_RaichuSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         OVERWORLD_FEMALE(
             sPicTable_RaichuF,
             SIZE_32x32,
@@ -4561,6 +4602,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Nidoqueen,
             gShinyOverworldPalette_Nidoqueen
         )
+        OVERWORLD_SURFING(
+            sPicTable_NidoqueenSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sNidoqueenLevelUpLearnset,
         .teachableLearnset = sNidoqueenTeachableLearnset,
         .surfApplyWet = TRUE,
@@ -4788,6 +4837,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Nidoking,
             gShinyOverworldPalette_Nidoking
         )
+        OVERWORLD_SURFING(
+            sPicTable_NidokingSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sNidokingLevelUpLearnset,
         .teachableLearnset = sNidokingTeachableLearnset,
         .surfApplyWet = TRUE,
@@ -7381,6 +7438,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Psyduck,
             gShinyOverworldPalette_Psyduck
         )
+        OVERWORLD_SURFING(
+            sPicTable_PsyduckSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sPsyduckLevelUpLearnset,
         .teachableLearnset = sPsyduckTeachableLearnset,
         .eggMoveLearnset = sPsyduckEggMoveLearnset,
@@ -7453,6 +7518,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Golduck,
             gShinyOverworldPalette_Golduck
         )
+        OVERWORLD_SURFING(
+            sPicTable_GolduckSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sGolduckLevelUpLearnset,
         .teachableLearnset = sGolduckTeachableLearnset,
         .surfSpeed = 3,
@@ -8022,6 +8095,13 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Poliwag,
             gShinyOverworldPalette_Poliwag
         )
+        OVERWORLD_SURFING(
+            sPicTable_PoliwagSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
         .levelUpLearnset = sPoliwagLevelUpLearnset,
         .teachableLearnset = sPoliwagTeachableLearnset,
         .eggMoveLearnset = sPoliwagEggMoveLearnset,
@@ -8097,6 +8177,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Poliwhirl,
             gShinyOverworldPalette_Poliwhirl
         )
+        OVERWORLD_SURFING(
+            sPicTable_PoliwhirlSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sPoliwhirlLevelUpLearnset,
         .teachableLearnset = sPoliwhirlTeachableLearnset,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_WATER_STONE, SPECIES_POLIWRATH},
@@ -8177,6 +8265,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Poliwrath,
             gShinyOverworldPalette_Poliwrath
         )
+        OVERWORLD_SURFING(
+            sPicTable_PoliwrathSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sPoliwrathLevelUpLearnset,
         .teachableLearnset = sPoliwrathTeachableLearnset,
     },
@@ -8263,6 +8359,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Politoed,
             gShinyOverworldPalette_Politoed
         )
+        OVERWORLD_SURFING(
+            sPicTable_PolitoedSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         OVERWORLD_FEMALE(
             sPicTable_PolitoedF,
             SIZE_32x32,
@@ -9225,6 +9329,13 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Tentacool,
             gShinyOverworldPalette_Tentacool
         )
+        OVERWORLD_SURFING(
+            sPicTable_TentacoolSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
         .levelUpLearnset = sTentacoolLevelUpLearnset,
         .teachableLearnset = sTentacoolTeachableLearnset,
         .eggMoveLearnset = sTentacoolEggMoveLearnset,
@@ -9296,6 +9407,13 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             sAnimTable_Following,
             gOverworldPalette_Tentacruel,
             gShinyOverworldPalette_Tentacruel
+        )
+        OVERWORLD_SURFING(
+            sPicTable_TentacruelSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
         )
         .levelUpLearnset = sTentacruelLevelUpLearnset,
         .teachableLearnset = sTentacruelTeachableLearnset,
@@ -10093,6 +10211,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Slowpoke,
             gShinyOverworldPalette_Slowpoke
         )
+        OVERWORLD_SURFING(
+            sPicTable_SlowpokeSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sSlowpokeLevelUpLearnset,
         .teachableLearnset = sSlowpokeTeachableLearnset,
         .eggMoveLearnset = sSlowpokeEggMoveLearnset,
@@ -10167,6 +10293,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Slowbro,
             gShinyOverworldPalette_Slowbro
         )
+        OVERWORLD_SURFING(
+            sPicTable_SlowbroSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sSlowbroLevelUpLearnset,
         .teachableLearnset = sSlowbroTeachableLearnset,
         .formSpeciesIdTable = sSlowbroFormSpeciesIdTable,
@@ -10239,6 +10373,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Slowking,
             gShinyOverworldPalette_Slowking
         )
+        OVERWORLD_SURFING(
+            sPicTable_SlowkingSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sSlowkingLevelUpLearnset,
         .teachableLearnset = sSlowkingTeachableLearnset,
         .formSpeciesIdTable = sSlowkingFormSpeciesIdTable,
@@ -10376,6 +10518,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_SlowpokeGalar,
             gShinyOverworldPalette_SlowpokeGalar
         )
+        OVERWORLD_SURFING(
+            sPicTable_SlowpokeGalarSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .isGalarianForm = TRUE,
         .levelUpLearnset = sSlowpokeGalarLevelUpLearnset,
         .teachableLearnset = sSlowpokeGalarTeachableLearnset,
@@ -10447,6 +10597,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_SlowbroGalar,
             gShinyOverworldPalette_SlowbroGalar
         )
+        OVERWORLD_SURFING(
+            sPicTable_SlowbroGalarSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .isGalarianForm = TRUE,
         .levelUpLearnset = sSlowbroGalarLevelUpLearnset,
         .teachableLearnset = sSlowbroGalarTeachableLearnset,
@@ -10514,6 +10672,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_SlowkingGalar,
             gShinyOverworldPalette_SlowkingGalar
         )
+        OVERWORLD_SURFING(
+            sPicTable_SlowkingGalarSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .isGalarianForm = TRUE,
         .levelUpLearnset = sSlowkingGalarLevelUpLearnset,
         .teachableLearnset = sSlowkingGalarTeachableLearnset,
@@ -11223,6 +11389,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Seel,
             gShinyOverworldPalette_Seel
         )
+        OVERWORLD_SURFING(
+            sPicTable_SeelSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sSeelLevelUpLearnset,
         .teachableLearnset = sSeelTeachableLearnset,
         .eggMoveLearnset = sSeelEggMoveLearnset,
@@ -11297,6 +11471,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Dewgong,
             gShinyOverworldPalette_Dewgong
         )
+        OVERWORLD_SURFING(
+            sPicTable_DewgongSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sDewgongLevelUpLearnset,
         .teachableLearnset = sDewgongTeachableLearnset,
     },
@@ -11660,6 +11842,13 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Shellder,
             gShinyOverworldPalette_Shellder
         )
+        OVERWORLD_SURFING(
+            sPicTable_ShellderSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
         .levelUpLearnset = sShellderLevelUpLearnset,
         .teachableLearnset = sShellderTeachableLearnset,
         .eggMoveLearnset = sShellderEggMoveLearnset,
@@ -11738,6 +11927,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Cloyster,
             gShinyOverworldPalette_Cloyster
         )
+        OVERWORLD_SURFING(
+            sPicTable_CloysterSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sCloysterLevelUpLearnset,
         .teachableLearnset = sCloysterTeachableLearnset,
     },
@@ -12568,6 +12765,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Krabby,
             gShinyOverworldPalette_Krabby
         )
+        OVERWORLD_SURFING(
+            sPicTable_KrabbySurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sKrabbyLevelUpLearnset,
         .teachableLearnset = sKrabbyTeachableLearnset,
         .eggMoveLearnset = sKrabbyEggMoveLearnset,
@@ -12638,6 +12843,13 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             sAnimTable_Following,
             gOverworldPalette_Kingler,
             gShinyOverworldPalette_Kingler
+        )
+        OVERWORLD_SURFING(
+            sPicTable_KinglerSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
         )
         .levelUpLearnset = sKinglerLevelUpLearnset,
         .teachableLearnset = sKinglerTeachableLearnset,
@@ -13871,6 +14083,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Lickitung,
             gShinyOverworldPalette_Lickitung
         )
+        OVERWORLD_SURFING(
+            sPicTable_LickitungSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sLickitungLevelUpLearnset,
         .teachableLearnset = sLickitungTeachableLearnset,
         .eggMoveLearnset = sLickitungEggMoveLearnset,
@@ -13949,6 +14169,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Lickilicky,
             gShinyOverworldPalette_Lickilicky
         )
+        OVERWORLD_SURFING(
+            sPicTable_LickilickySurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sLickilickyLevelUpLearnset,
         .teachableLearnset = sLickilickyTeachableLearnset,
     },
@@ -14254,6 +14482,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Rhyhorn,
             gShinyOverworldPalette_Rhyhorn
         )
+        OVERWORLD_SURFING(
+            sPicTable_RhyhornSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         OVERWORLD_FEMALE(
             sPicTable_RhyhornF,
             SIZE_32x32,
@@ -14336,6 +14572,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Rhydon,
             gShinyOverworldPalette_Rhydon
         )
+        OVERWORLD_SURFING(
+            sPicTable_RhydonSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         OVERWORLD_FEMALE(
             sPicTable_RhydonF,
             SIZE_32x32,
@@ -14434,6 +14678,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             TRACKS_FOOT,
             sAnimTable_Following
         )
+        OVERWORLD_SURFING(
+            sPicTable_RhyperiorSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sRhyperiorLevelUpLearnset,
         .teachableLearnset = sRhyperiorTeachableLearnset,
     },
@@ -14879,6 +15131,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Kangaskhan,
             gShinyOverworldPalette_Kangaskhan
         )
+        OVERWORLD_SURFING(
+            sPicTable_KangaskhanSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sKangaskhanLevelUpLearnset,
         .teachableLearnset = sKangaskhanTeachableLearnset,
         .eggMoveLearnset = sKangaskhanEggMoveLearnset,
@@ -15029,6 +15289,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Horsea,
             gShinyOverworldPalette_Horsea
         )
+        OVERWORLD_SURFING(
+            sPicTable_HorseaSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sHorseaLevelUpLearnset,
         .teachableLearnset = sHorseaTeachableLearnset,
         .eggMoveLearnset = sHorseaEggMoveLearnset,
@@ -15107,6 +15375,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Seadra,
             gShinyOverworldPalette_Seadra
         )
+        OVERWORLD_SURFING(
+            sPicTable_SeadraSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sSeadraLevelUpLearnset,
         .teachableLearnset = sSeadraTeachableLearnset,
         .evolutions = EVOLUTION({EVO_TRADE, 0, SPECIES_KINGDRA, CONDITIONS({IF_HOLD_ITEM, ITEM_DRAGON_SCALE})},
@@ -15194,6 +15470,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Kingdra,
             gShinyOverworldPalette_Kingdra
         )
+        OVERWORLD_SURFING(
+            sPicTable_KingdraSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sKingdraLevelUpLearnset,
         .teachableLearnset = sKingdraTeachableLearnset,
         .surfSpeed = 3,
@@ -15278,6 +15562,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Goldeen,
             gShinyOverworldPalette_Goldeen
         )
+        OVERWORLD_SURFING(
+            sPicTable_GoldeenSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         OVERWORLD_FEMALE(
             sPicTable_GoldeenF,
             SIZE_32x32,
@@ -15364,6 +15656,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Seaking,
             gShinyOverworldPalette_Seaking
         )
+        OVERWORLD_SURFING(
+            sPicTable_SeakingSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         OVERWORLD_FEMALE(
             sPicTable_SeakingF,
             SIZE_32x32,
@@ -15447,6 +15747,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Staryu,
             gShinyOverworldPalette_Staryu
         )
+        OVERWORLD_SURFING(
+            sPicTable_StaryuSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sStaryuLevelUpLearnset,
         .teachableLearnset = sStaryuTeachableLearnset,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_WATER_STONE, SPECIES_STARMIE}),
@@ -15521,6 +15829,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Starmie,
             gShinyOverworldPalette_Starmie
         )
+        OVERWORLD_SURFING(
+            sPicTable_StarmieSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sStarmieLevelUpLearnset,
         .teachableLearnset = sStarmieTeachableLearnset,
         .surfSpeed = 3,
@@ -16959,6 +17275,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Tauros,
             gShinyOverworldPalette_Tauros
         )
+        OVERWORLD_SURFING(
+            sPicTable_TaurosSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sTaurosLevelUpLearnset,
         .teachableLearnset = sTaurosTeachableLearnset,
         .formSpeciesIdTable = sTaurosFormSpeciesIdTable,
@@ -17024,6 +17348,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_TaurosPaldeaCombat,
             gShinyOverworldPalette_TaurosPaldeaCombat
         )
+        OVERWORLD_SURFING(
+            sPicTable_TaurosPaldeaCombatSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .isPaldeanForm = TRUE,
         .levelUpLearnset = sTaurosPaldeaCombatLevelUpLearnset,
         .teachableLearnset = sTaurosPaldeaCombatTeachableLearnset,
@@ -17090,6 +17422,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_TaurosPaldeaBlaze,
             gShinyOverworldPalette_TaurosPaldeaBlaze
         )
+        OVERWORLD_SURFING(
+            sPicTable_TaurosPaldeaBlazeSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .isPaldeanForm = TRUE,
         .levelUpLearnset = sTaurosPaldeaBlazeLevelUpLearnset,
         .teachableLearnset = sTaurosPaldeaBlazeTeachableLearnset,
@@ -17156,6 +17496,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_TaurosPaldeaAqua,
             gShinyOverworldPalette_TaurosPaldeaAqua
         )
+        OVERWORLD_SURFING(
+            sPicTable_TaurosPaldeaAquaSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .isPaldeanForm = TRUE,
         .levelUpLearnset = sTaurosPaldeaAquaLevelUpLearnset,
         .teachableLearnset = sTaurosPaldeaAquaTeachableLearnset,
@@ -17323,6 +17671,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Gyarados,
             gShinyOverworldPalette_Gyarados
         )
+        OVERWORLD_SURFING(
+            sPicTable_GyaradosSurfing,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         OVERWORLD_FEMALE(
             sPicTable_GyaradosF,
             SIZE_32x32,
@@ -17473,6 +17829,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Lapras,
             gShinyOverworldPalette_Lapras
         )
+        OVERWORLD_SURFING(
+            sPicTable_LaprasSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sLaprasLevelUpLearnset,
         .teachableLearnset = sLaprasTeachableLearnset,
         .eggMoveLearnset = sLaprasEggMoveLearnset,
@@ -17907,6 +18271,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Vaporeon,
             gShinyOverworldPalette_Vaporeon
         )
+        OVERWORLD_SURFING(
+            sPicTable_VaporeonSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sVaporeonLevelUpLearnset,
         .teachableLearnset = sVaporeonTeachableLearnset,
         .surfSpeed = 3,
@@ -18694,6 +19066,13 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Omanyte,
             gShinyOverworldPalette_Omanyte
         )
+        OVERWORLD_SURFING(
+            sPicTable_OmanyteSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
         .levelUpLearnset = sOmanyteLevelUpLearnset,
         .teachableLearnset = sOmanyteTeachableLearnset,
         .eggMoveLearnset = sOmanyteEggMoveLearnset,
@@ -18765,6 +19144,13 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             sAnimTable_Following,
             gOverworldPalette_Omastar,
             gShinyOverworldPalette_Omastar
+        )
+        OVERWORLD_SURFING(
+            sPicTable_OmastarSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
         )
         .levelUpLearnset = sOmastarLevelUpLearnset,
         .teachableLearnset = sOmastarTeachableLearnset,
@@ -18847,6 +19233,13 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Kabuto,
             gShinyOverworldPalette_Kabuto
         )
+        OVERWORLD_SURFING(
+            sPicTable_KabutoSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
         .levelUpLearnset = sKabutoLevelUpLearnset,
         .teachableLearnset = sKabutoTeachableLearnset,
         .eggMoveLearnset = sKabutoEggMoveLearnset,
@@ -18925,6 +19318,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Kabutops,
             gShinyOverworldPalette_Kabutops
         )
+        OVERWORLD_SURFING(
+            sPicTable_KabutopsSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sKabutopsLevelUpLearnset,
         .teachableLearnset = sKabutopsTeachableLearnset,
     },
@@ -19142,6 +19543,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Munchlax,
             gShinyOverworldPalette_Munchlax
         )
+        OVERWORLD_SURFING(
+            sPicTable_MunchlaxSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sMunchlaxLevelUpLearnset,
         .teachableLearnset = sMunchlaxTeachableLearnset,
         .eggMoveLearnset = sMunchlaxEggMoveLearnset,
@@ -19214,6 +19623,13 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             sAnimTable_Following,
             gOverworldPalette_Snorlax,
             gShinyOverworldPalette_Snorlax
+        )
+        OVERWORLD_SURFING(
+            sPicTable_SnorlaxSurfing,
+            SIZE_64x64,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
         )
         .levelUpLearnset = sSnorlaxLevelUpLearnset,
         .teachableLearnset = sSnorlaxTeachableLearnset,
@@ -19838,6 +20254,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Dratini,
             gShinyOverworldPalette_Dratini
         )
+        OVERWORLD_SURFING(
+            sPicTable_DratiniSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sDratiniLevelUpLearnset,
         .teachableLearnset = sDratiniTeachableLearnset,
         .eggMoveLearnset = sDratiniEggMoveLearnset,
@@ -19910,6 +20334,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Dragonair,
             gShinyOverworldPalette_Dragonair
         )
+        OVERWORLD_SURFING(
+            sPicTable_DragonairSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sDragonairLevelUpLearnset,
         .teachableLearnset = sDragonairTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 55, SPECIES_DRAGONITE}),
@@ -19986,6 +20418,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Dragonite,
             gShinyOverworldPalette_Dragonite
         )
+        OVERWORLD_SURFING(
+            sPicTable_DragoniteSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .levelUpLearnset = sDragoniteLevelUpLearnset,
         .teachableLearnset = sDragoniteTeachableLearnset,
         .surfSpeed = 3,
@@ -20296,6 +20736,14 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_Mew,
             gShinyOverworldPalette_Mew
         )
+        OVERWORLD_SURFING(
+            sPicTable_MewSurfing,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_NONE,
+            sAnimTable_Following,
+        )
+        OVERWORLD_SURFING_OVERLAY(sAnimTable_FollowingOverlay)
         .isMythical = TRUE,
         .isFrontierBanned = TRUE,
         .perfectIVCount = LEGENDARY_PERFECT_IV_COUNT,

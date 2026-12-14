@@ -501,8 +501,10 @@ struct SpeciesInfo /*0xC4*/
     struct ObjectEventGraphicsInfo overworldData;
     struct ObjectEventGraphicsInfo overworldDataFlying;
     struct ObjectEventGraphicsInfo overworldDataSurfing;
+    const union AnimCmd *const *overworldAnimsSurfingOverlay;
 #if P_GENDER_DIFFERENCES
     struct ObjectEventGraphicsInfo overworldDataFemale;
+    struct ObjectEventGraphicsInfo overworldDataSurfingFemale;
 #endif //P_GENDER_DIFFERENCES
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const void* overworldPalette;

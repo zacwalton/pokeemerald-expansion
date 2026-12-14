@@ -6,6 +6,7 @@
 #include "field_player_avatar.h"
 #include "main.h"
 #include "party_menu.h"
+#include "pokeride.h"
 #include "sprite.h"
 #include "surfable.h"
 #include "constants/event_object_movement.h"
@@ -22,7 +23,7 @@ extern void SynchroniseSurfAnim(struct ObjectEvent *playerObj, struct Sprite *sp
 extern void SynchroniseSurfPosition(struct ObjectEvent *playerObj, struct Sprite *sprite);
 extern void UpdateBobbingEffect(struct ObjectEvent *playerObj, struct Sprite *playerSprite, struct Sprite *sprite);
 
-static void CreateOverlaySprite(void);
+static void CreateOverlaySprite(u16 graphicsId, const union AnimCmd *const *overlayAnims);
 static void UpdateSurfMonOverlay(struct Sprite *sprite);
 
 struct RideablePokemon
@@ -30,11 +31,6 @@ struct RideablePokemon
     u16 species;
     u8 trainerPose;
 };
-
-#include "data/object_events/surfable/surfable_pokemon.h"
-#include "data/object_events/surfable/surfable_pokemon_graphics.h"
-#include "data/object_events/surfable/surfable_pokemon_pic_tables.h"
-#include "data/object_events/surfable/surfable_pokemon_templates.h"
 
 static EWRAM_DATA u16 sCurrentSurfMon = {0};
 static bool16 sFreezeSurfBlob = FALSE;
@@ -45,54 +41,34 @@ static u16 GetSurfMonSpecies(void)
 	u16 species;
 	
 	i = gSaveBlock1Ptr->rideMonIndex;
-    if (i > PARTY_SIZE)
+    if (i >= PARTY_SIZE)
         return SPECIES_NONE;
 
 	species = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES);
     return species;
 }
 
-static u16 GetSurfablePokemonSprite(void)
-{
-	//moved this from u8 to u32, was causing a crash with later mons
-    u32 i;
-    u16 mon = GetSurfMonSpecies();
-
-    for (i = 0; i < ARRAY_COUNT(gSurfablePokemon); i++)
-    {
-        if (mon == gSurfablePokemon[i].species)
-            return i;
-    }
-    return 0xFFFF;
-}
-
-static void LoadSurfOverworldPalette(void)
-{
-    u8 i;
-
-    i = gSaveBlock1Ptr->rideMonIndex;
-
-    if (IsMonShiny(&gPlayerParty[i]) == TRUE)
-        LoadSpritePalette(&sSurfablePokemonShinyPalettes[sCurrentSurfMon]);
-    else
-        LoadSpritePalette(&sSurfablePokemonPalettes[sCurrentSurfMon]);
-}
-
 u32 CreateSurfablePokemonSprite(void)
 {
     u8 spriteId;
     struct Sprite *sprite;
+    u8 surfMon = gSaveBlock1Ptr->rideMonIndex;
+    u16 species = GetMonData(&gPlayerParty[surfMon], MON_DATA_SPECIES);
+    
+    u16 graphicsId = GetMonGraphicsId(&gPlayerParty[surfMon]);
+
+    const struct ObjectEventGraphicsInfo *graphicsInfo;
+    graphicsInfo = GetObjectEventGraphicsInfo(graphicsId, MOVEMENTSTATE_SURFING);
 
     SetSpritePosToOffsetMapCoords((s16 *)&gFieldEffectArguments[0], (s16 *)&gFieldEffectArguments[1], 8, 8);
 
-    sCurrentSurfMon = GetSurfablePokemonSprite();
-    if (sCurrentSurfMon != 0xFFFF)
+    if (species != SPECIES_NONE && species < NUM_SPECIES)
     {
-        LoadSurfOverworldPalette();
-        spriteId = CreateSpriteAtEnd(&gSurfablePokemonOverworldSprites[sCurrentSurfMon], gFieldEffectArguments[0], gFieldEffectArguments[1], 0x96);
-        if (gSurfablePokemonOverlaySprites[sCurrentSurfMon].tileTag == 0xFFFF)
+        spriteId = CreateObjectGraphicsSprite(graphicsId, UpdateSurfBlobFieldEffect, gFieldEffectArguments[0], gFieldEffectArguments[1], 0x96, MOVEMENTSTATE_SURFING);
+        gSprites[spriteId].anims = gSurfablePokemonAnimTable;
+        if (gSpeciesInfo[species].overworldAnimsSurfingOverlay != NULL)
         {
-            CreateOverlaySprite();
+            CreateOverlaySprite(graphicsId, gSpeciesInfo[species].overworldAnimsSurfingOverlay);
         }
     }
     else
@@ -115,18 +91,20 @@ u32 CreateSurfablePokemonSprite(void)
     return spriteId;
 }
 
-static void CreateOverlaySprite(void)
+static void CreateOverlaySprite(u16 graphicsId, const union AnimCmd *const *overlayAnims)
 {
     u8 overlaySprite;
     u8 subpriority;
     struct Sprite *sprite;
 
     subpriority = gSprites[gPlayerAvatar.spriteId].subpriority - 1;
-    overlaySprite = CreateSpriteAtEnd(&gSurfablePokemonOverlaySprites[sCurrentSurfMon], gFieldEffectArguments[0], gFieldEffectArguments[1], subpriority);
+    overlaySprite = CreateObjectGraphicsSprite(graphicsId, UpdateSurfMonOverlay, gFieldEffectArguments[0], gFieldEffectArguments[1], subpriority, MOVEMENTSTATE_SURFING);
 
     if (overlaySprite != MAX_SPRITES)
     {
         sprite = &gSprites[overlaySprite];
+        sprite->anims = overlayAnims;
+        StartSpriteAnim(sprite, 0);
         sprite->coordOffsetEnabled = TRUE;
         sprite->data[2] = gFieldEffectArguments[2];
         sprite->data[3] = -1;

@@ -2030,7 +2030,16 @@ const struct ObjectEventGraphicsInfo *SpeciesToGraphicsInfo(u32 species, bool32 
         }
         else if (movementState == MOVEMENTSTATE_SURFING && gSpeciesInfo[species].overworldDataSurfing.images != NULL)
         {
-            graphicsInfo = &gSpeciesInfo[species].overworldDataSurfing;
+            #if P_GENDER_DIFFERENCES
+            if (female && gSpeciesInfo[species].overworldDataSurfingFemale.images != NULL)
+            {
+                graphicsInfo = &gSpeciesInfo[species].overworldDataSurfingFemale;
+            }
+            else
+            #endif
+            {
+                graphicsInfo = &gSpeciesInfo[species].overworldDataSurfing;
+            }
         }
         else
     #if P_GENDER_DIFFERENCES

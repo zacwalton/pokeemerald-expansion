@@ -1563,3 +1563,85 @@ static const struct StepAnimTable sStepAnimTables[] = {
     },
     {},
 };
+
+const union AnimCmd sAnim_OverlaySouth[] = {
+    ANIMCMD_FRAME(6, 16),
+    ANIMCMD_FRAME(7, 16),
+    ANIMCMD_JUMP(0),
+};
+
+const union AnimCmd sAnim_OverlayNorth[] = {
+    ANIMCMD_FRAME(8, 16),
+    ANIMCMD_FRAME(9, 16),
+    ANIMCMD_JUMP(0),
+};
+
+const union AnimCmd sAnim_OverlayWest[] = {
+    ANIMCMD_FRAME(10, 16),
+    ANIMCMD_FRAME(11, 16),
+    ANIMCMD_JUMP(0),
+};
+
+const union AnimCmd sAnim_OverlayEast[] = {
+    ANIMCMD_FRAME(10, 16, .hFlip = TRUE),
+    ANIMCMD_FRAME(11, 16, .hFlip = TRUE),
+    ANIMCMD_JUMP(0),
+};
+
+const union AnimCmd *const sAnimTable_FollowingOverlay[] = {
+    [ANIM_STD_FACE_SOUTH] = sAnim_OverlaySouth,
+    [ANIM_STD_FACE_NORTH] = sAnim_OverlayNorth,
+    [ANIM_STD_FACE_WEST] = sAnim_OverlayWest,
+    [ANIM_STD_FACE_EAST] = sAnim_OverlayEast,
+};
+
+const union AnimCmd gSurfablePokemonAnim_FaceSouth[] =
+{
+    ANIMCMD_FRAME(0, 16),
+    ANIMCMD_FRAME(1, 16),
+    ANIMCMD_JUMP(0),
+};
+
+const union AnimCmd gSurfablePokemonAnim_FaceNorth[] =
+{
+    ANIMCMD_FRAME(2, 16),
+    ANIMCMD_FRAME(3, 16),
+    ANIMCMD_JUMP(0),
+};
+
+const union AnimCmd gSurfablePokemonAnim_FaceWest[] =
+{
+    ANIMCMD_FRAME(4, 16),
+    ANIMCMD_FRAME(5, 16),
+    ANIMCMD_JUMP(0),
+};
+
+const union AnimCmd gSurfablePokemonAnim_FaceEast[] =
+{
+    ANIMCMD_FRAME(4, 16, .hFlip = TRUE),
+    ANIMCMD_FRAME(5, 16, .hFlip = TRUE),
+    ANIMCMD_JUMP(0),
+};
+
+const union AnimCmd gSurfablePokemonAnim_NoFlipFaceEast[] =
+{
+    ANIMCMD_FRAME(6, 16),
+    ANIMCMD_FRAME(7, 16),
+    ANIMCMD_JUMP(0),
+};
+
+const union AnimCmd *const gSurfablePokemonAnimTable[] =
+{
+    gSurfablePokemonAnim_FaceSouth,
+    gSurfablePokemonAnim_FaceNorth,
+    gSurfablePokemonAnim_FaceWest,
+    gSurfablePokemonAnim_FaceEast,
+};
+
+const union AnimCmd *const gSurfablePokemonNoFlipAnimTable[] =
+{
+    gSurfablePokemonAnim_FaceSouth,
+    gSurfablePokemonAnim_FaceNorth,
+    gSurfablePokemonAnim_FaceWest,
+    gSurfablePokemonAnim_NoFlipFaceEast,
+};

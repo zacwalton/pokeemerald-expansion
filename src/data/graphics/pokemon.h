@@ -288,6 +288,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Squirtle[] = INCBIN_COMP("graphics/pokemon/squirtle/overworld.4bpp");
+    const u32 gObjectEventPic_SquirtleSurfing[] = INCBIN_COMP("graphics/pokemon/squirtle/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Squirtle[] = INCBIN_U16("graphics/pokemon/squirtle/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Squirtle[] = INCBIN_U16("graphics/pokemon/squirtle/overworld_shiny.gbapal");
@@ -315,6 +316,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Wartortle[] = INCBIN_COMP("graphics/pokemon/wartortle/overworld.4bpp");
+    const u32 gObjectEventPic_WartortleSurfing[] = INCBIN_COMP("graphics/pokemon/wartortle/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Wartortle[] = INCBIN_U16("graphics/pokemon/wartortle/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Wartortle[] = INCBIN_U16("graphics/pokemon/wartortle/overworld_shiny.gbapal");
@@ -342,7 +344,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Blastoise[] = INCBIN_COMP("graphics/pokemon/blastoise/overworld.4bpp");
-    const u32 gObjectEventPic_BlastoiseSurfing[] = INCBIN_COMP("graphics/object_events/pics/pokemon/surfable/0009_blastoise.4bpp");
+    const u32 gObjectEventPic_BlastoiseSurfing[] = INCBIN_COMP("graphics/pokemon/blastoise/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Blastoise[] = INCBIN_U16("graphics/pokemon/blastoise/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Blastoise[] = INCBIN_U16("graphics/pokemon/blastoise/overworld_shiny.gbapal");
@@ -913,6 +915,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Pichu[] = INCBIN_COMP("graphics/pokemon/pichu/overworld.4bpp");
+    const u32 gObjectEventPic_PichuSurfing[] = INCBIN_COMP("graphics/pokemon/pichu/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Pichu[] = INCBIN_U16("graphics/pokemon/pichu/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Pichu[] = INCBIN_U16("graphics/pokemon/pichu/overworld_shiny.gbapal");
@@ -954,6 +957,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Pikachu[] = INCBIN_COMP("graphics/pokemon/pikachu/overworld.4bpp");
+    const u32 gObjectEventPic_PikachuSurfing[] = INCBIN_COMP("graphics/pokemon/pikachu/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Pikachu[] = INCBIN_U16("graphics/pokemon/pikachu/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Pikachu[] = INCBIN_U16("graphics/pokemon/pikachu/overworld_shiny.gbapal");
@@ -1120,6 +1124,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Raichu[] = INCBIN_COMP("graphics/pokemon/raichu/overworld.4bpp");
+    const u32 gObjectEventPic_RaichuSurfing[] = INCBIN_COMP("graphics/pokemon/raichu/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Raichu[] = INCBIN_U16("graphics/pokemon/raichu/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Raichu[] = INCBIN_U16("graphics/pokemon/raichu/overworld_shiny.gbapal");
@@ -1309,6 +1314,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Nidoqueen[] = INCBIN_COMP("graphics/pokemon/nidoqueen/overworld.4bpp");
+    const u32 gObjectEventPic_NidoqueenSurfing[] = INCBIN_COMP("graphics/pokemon/nidoqueen/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Nidoqueen[] = INCBIN_U16("graphics/pokemon/nidoqueen/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Nidoqueen[] = INCBIN_U16("graphics/pokemon/nidoqueen/overworld_shiny.gbapal");
@@ -1390,6 +1396,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Nidoking[] = INCBIN_COMP("graphics/pokemon/nidoking/overworld.4bpp");
+    const u32 gObjectEventPic_NidokingSurfing[] = INCBIN_COMP("graphics/pokemon/nidoking/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Nidoking[] = INCBIN_U16("graphics/pokemon/nidoking/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Nidoking[] = INCBIN_U16("graphics/pokemon/nidoking/overworld_shiny.gbapal");
@@ -2228,6 +2235,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Psyduck[] = INCBIN_COMP("graphics/pokemon/psyduck/overworld.4bpp");
+    const u32 gObjectEventPic_PsyduckSurfing[] = INCBIN_COMP("graphics/pokemon/psyduck/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Psyduck[] = INCBIN_U16("graphics/pokemon/psyduck/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Psyduck[] = INCBIN_U16("graphics/pokemon/psyduck/overworld_shiny.gbapal");
@@ -2255,6 +2263,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Golduck[] = INCBIN_COMP("graphics/pokemon/golduck/overworld.4bpp");
+    const u32 gObjectEventPic_GolduckSurfing[] = INCBIN_COMP("graphics/pokemon/golduck/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Golduck[] = INCBIN_U16("graphics/pokemon/golduck/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Golduck[] = INCBIN_U16("graphics/pokemon/golduck/overworld_shiny.gbapal");
@@ -2442,6 +2451,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Poliwag[] = INCBIN_COMP("graphics/pokemon/poliwag/overworld.4bpp");
+    const u32 gObjectEventPic_PoliwagSurfing[] = INCBIN_COMP("graphics/pokemon/poliwag/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Poliwag[] = INCBIN_U16("graphics/pokemon/poliwag/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Poliwag[] = INCBIN_U16("graphics/pokemon/poliwag/overworld_shiny.gbapal");
@@ -2469,6 +2479,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Poliwhirl[] = INCBIN_COMP("graphics/pokemon/poliwhirl/overworld.4bpp");
+    const u32 gObjectEventPic_PoliwhirlSurfing[] = INCBIN_COMP("graphics/pokemon/poliwhirl/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Poliwhirl[] = INCBIN_U16("graphics/pokemon/poliwhirl/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Poliwhirl[] = INCBIN_U16("graphics/pokemon/poliwhirl/overworld_shiny.gbapal");
@@ -2496,6 +2507,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Poliwrath[] = INCBIN_COMP("graphics/pokemon/poliwrath/overworld.4bpp");
+    const u32 gObjectEventPic_PoliwrathSurfing[] = INCBIN_COMP("graphics/pokemon/poliwrath/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Poliwrath[] = INCBIN_U16("graphics/pokemon/poliwrath/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Poliwrath[] = INCBIN_U16("graphics/pokemon/poliwrath/overworld_shiny.gbapal");
@@ -2524,6 +2536,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Politoed[] = INCBIN_COMP("graphics/pokemon/politoed/overworld.4bpp");
+    const u32 gObjectEventPic_PolitoedSurfing[] = INCBIN_COMP("graphics/pokemon/politoed/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Politoed[] = INCBIN_U16("graphics/pokemon/politoed/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Politoed[] = INCBIN_U16("graphics/pokemon/politoed/overworld_shiny.gbapal");
@@ -2858,6 +2871,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Tentacool[] = INCBIN_COMP("graphics/pokemon/tentacool/overworld.4bpp");
+    const u32 gObjectEventPic_TentacoolSurfing[] = INCBIN_COMP("graphics/pokemon/tentacool/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Tentacool[] = INCBIN_U16("graphics/pokemon/tentacool/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Tentacool[] = INCBIN_U16("graphics/pokemon/tentacool/overworld_shiny.gbapal");
@@ -2885,6 +2899,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Tentacruel[] = INCBIN_COMP("graphics/pokemon/tentacruel/overworld.4bpp");
+    const u32 gObjectEventPic_TentacruelSurfing[] = INCBIN_COMP("graphics/pokemon/tentacruel/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Tentacruel[] = INCBIN_U16("graphics/pokemon/tentacruel/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Tentacruel[] = INCBIN_U16("graphics/pokemon/tentacruel/overworld_shiny.gbapal");
@@ -3126,6 +3141,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Slowpoke[] = INCBIN_COMP("graphics/pokemon/slowpoke/overworld.4bpp");
+    const u32 gObjectEventPic_SlowpokeSurfing[] = INCBIN_COMP("graphics/pokemon/slowpoke/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Slowpoke[] = INCBIN_U16("graphics/pokemon/slowpoke/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Slowpoke[] = INCBIN_U16("graphics/pokemon/slowpoke/overworld_shiny.gbapal");
@@ -3153,6 +3169,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Slowbro[] = INCBIN_COMP("graphics/pokemon/slowbro/overworld.4bpp");
+    const u32 gObjectEventPic_SlowbroSurfing[] = INCBIN_COMP("graphics/pokemon/slowbro/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Slowbro[] = INCBIN_U16("graphics/pokemon/slowbro/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Slowbro[] = INCBIN_U16("graphics/pokemon/slowbro/overworld_shiny.gbapal");
@@ -3181,6 +3198,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Slowking[] = INCBIN_COMP("graphics/pokemon/slowking/overworld.4bpp");
+    const u32 gObjectEventPic_SlowkingSurfing[] = INCBIN_COMP("graphics/pokemon/slowking/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Slowking[] = INCBIN_U16("graphics/pokemon/slowking/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Slowking[] = INCBIN_U16("graphics/pokemon/slowking/overworld_shiny.gbapal");
@@ -3211,6 +3229,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonIcon_SlowpokeGalar[] = INCBIN_U8("graphics/pokemon/slowpoke/galar/icon.4bpp");
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_SlowpokeGalar[] = INCBIN_COMP("graphics/pokemon/slowpoke/galar/overworld.4bpp");
+    const u32 gObjectEventPic_SlowpokeGalarSurfing[] = INCBIN_COMP("graphics/pokemon/slowpoke/galar/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_SlowpokeGalar[] = INCBIN_U16("graphics/pokemon/slowpoke/galar/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_SlowpokeGalar[] = INCBIN_U16("graphics/pokemon/slowpoke/galar/overworld_shiny.gbapal");
@@ -3224,6 +3243,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonIcon_SlowbroGalar[] = INCBIN_U8("graphics/pokemon/slowbro/galar/icon.4bpp");
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_SlowbroGalar[] = INCBIN_COMP("graphics/pokemon/slowbro/galar/overworld.4bpp");
+    const u32 gObjectEventPic_SlowbroGalarSurfing[] = INCBIN_COMP("graphics/pokemon/slowbro/galar/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_SlowbroGalar[] = INCBIN_U16("graphics/pokemon/slowbro/galar/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_SlowbroGalar[] = INCBIN_U16("graphics/pokemon/slowbro/galar/overworld_shiny.gbapal");
@@ -3238,6 +3258,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonIcon_SlowkingGalar[] = INCBIN_U8("graphics/pokemon/slowking/galar/icon.4bpp");
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_SlowkingGalar[] = INCBIN_COMP("graphics/pokemon/slowking/galar/overworld.4bpp");
+    const u32 gObjectEventPic_SlowkingGalarSurfing[] = INCBIN_COMP("graphics/pokemon/slowking/galar/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_SlowkingGalar[] = INCBIN_U16("graphics/pokemon/slowking/galar/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_SlowkingGalar[] = INCBIN_U16("graphics/pokemon/slowking/galar/overworld_shiny.gbapal");
@@ -3475,6 +3496,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Seel[] = INCBIN_COMP("graphics/pokemon/seel/overworld.4bpp");
+    const u32 gObjectEventPic_SeelSurfing[] = INCBIN_COMP("graphics/pokemon/seel/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Seel[] = INCBIN_U16("graphics/pokemon/seel/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Seel[] = INCBIN_U16("graphics/pokemon/seel/overworld_shiny.gbapal");
@@ -3502,6 +3524,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Dewgong[] = INCBIN_COMP("graphics/pokemon/dewgong/overworld.4bpp");
+    const u32 gObjectEventPic_DewgongSurfing[] = INCBIN_COMP("graphics/pokemon/dewgong/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Dewgong[] = INCBIN_U16("graphics/pokemon/dewgong/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Dewgong[] = INCBIN_U16("graphics/pokemon/dewgong/overworld_shiny.gbapal");
@@ -3615,6 +3638,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Shellder[] = INCBIN_COMP("graphics/pokemon/shellder/overworld.4bpp");
+    const u32 gObjectEventPic_ShellderSurfing[] = INCBIN_COMP("graphics/pokemon/shellder/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Shellder[] = INCBIN_U16("graphics/pokemon/shellder/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Shellder[] = INCBIN_U16("graphics/pokemon/shellder/overworld_shiny.gbapal");
@@ -3642,6 +3666,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Cloyster[] = INCBIN_COMP("graphics/pokemon/cloyster/overworld.4bpp");
+    const u32 gObjectEventPic_CloysterSurfing[] = INCBIN_COMP("graphics/pokemon/cloyster/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Cloyster[] = INCBIN_U16("graphics/pokemon/cloyster/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Cloyster[] = INCBIN_U16("graphics/pokemon/cloyster/overworld_shiny.gbapal");
@@ -3929,6 +3954,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Krabby[] = INCBIN_COMP("graphics/pokemon/krabby/overworld.4bpp");
+    const u32 gObjectEventPic_KrabbySurfing[] = INCBIN_COMP("graphics/pokemon/krabby/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Krabby[] = INCBIN_U16("graphics/pokemon/krabby/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Krabby[] = INCBIN_U16("graphics/pokemon/krabby/overworld_shiny.gbapal");
@@ -3956,6 +3982,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Kingler[] = INCBIN_COMP("graphics/pokemon/kingler/overworld.4bpp");
+    const u32 gObjectEventPic_KinglerSurfing[] = INCBIN_COMP("graphics/pokemon/kingler/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Kingler[] = INCBIN_U16("graphics/pokemon/kingler/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Kingler[] = INCBIN_U16("graphics/pokemon/kingler/overworld_shiny.gbapal");
@@ -4340,6 +4367,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Lickitung[] = INCBIN_COMP("graphics/pokemon/lickitung/overworld.4bpp");
+    const u32 gObjectEventPic_LickitungSurfing[] = INCBIN_COMP("graphics/pokemon/lickitung/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Lickitung[] = INCBIN_U16("graphics/pokemon/lickitung/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Lickitung[] = INCBIN_U16("graphics/pokemon/lickitung/overworld_shiny.gbapal");
@@ -4357,6 +4385,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Lickilicky[] = INCBIN_COMP("graphics/pokemon/lickilicky/overworld.4bpp");
+    const u32 gObjectEventPic_LickilickySurfing[] = INCBIN_COMP("graphics/pokemon/lickilicky/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Lickilicky[] = INCBIN_U16("graphics/pokemon/lickilicky/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Lickilicky[] = INCBIN_U16("graphics/pokemon/lickilicky/overworld_shiny.gbapal");
@@ -4458,6 +4487,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Rhyhorn[] = INCBIN_COMP("graphics/pokemon/rhyhorn/overworld.4bpp");
+    const u32 gObjectEventPic_RhyhornSurfing[] = INCBIN_COMP("graphics/pokemon/rhyhorn/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Rhyhorn[] = INCBIN_U16("graphics/pokemon/rhyhorn/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Rhyhorn[] = INCBIN_U16("graphics/pokemon/rhyhorn/overworld_shiny.gbapal");
@@ -4493,6 +4523,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Rhydon[] = INCBIN_COMP("graphics/pokemon/rhydon/overworld.4bpp");
+    const u32 gObjectEventPic_RhydonSurfing[] = INCBIN_COMP("graphics/pokemon/rhydon/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Rhydon[] = INCBIN_U16("graphics/pokemon/rhydon/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Rhydon[] = INCBIN_U16("graphics/pokemon/rhydon/overworld_shiny.gbapal");
@@ -4518,6 +4549,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Rhyperior[] = INCBIN_COMP("graphics/pokemon/rhyperior/overworld.4bpp");
+    const u32 gObjectEventPic_RhyperiorSurfing[] = INCBIN_COMP("graphics/pokemon/rhyperior/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Rhyperior[] = INCBIN_U16("graphics/pokemon/rhyperior/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Rhyperior[] = INCBIN_U16("graphics/pokemon/rhyperior/overworld_shiny.gbapal");
@@ -4686,6 +4718,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Kangaskhan[] = INCBIN_COMP("graphics/pokemon/kangaskhan/overworld.4bpp");
+    const u32 gObjectEventPic_KangaskhanSurfing[] = INCBIN_COMP("graphics/pokemon/kangaskhan/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Kangaskhan[] = INCBIN_U16("graphics/pokemon/kangaskhan/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Kangaskhan[] = INCBIN_U16("graphics/pokemon/kangaskhan/overworld_shiny.gbapal");
@@ -4730,6 +4763,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Horsea[] = INCBIN_COMP("graphics/pokemon/horsea/overworld.4bpp");
+    const u32 gObjectEventPic_HorseaSurfing[] = INCBIN_COMP("graphics/pokemon/horsea/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Horsea[] = INCBIN_U16("graphics/pokemon/horsea/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Horsea[] = INCBIN_U16("graphics/pokemon/horsea/overworld_shiny.gbapal");
@@ -4757,6 +4791,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Seadra[] = INCBIN_COMP("graphics/pokemon/seadra/overworld.4bpp");
+    const u32 gObjectEventPic_SeadraSurfing[] = INCBIN_COMP("graphics/pokemon/seadra/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Seadra[] = INCBIN_U16("graphics/pokemon/seadra/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Seadra[] = INCBIN_U16("graphics/pokemon/seadra/overworld_shiny.gbapal");
@@ -4785,6 +4820,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Kingdra[] = INCBIN_COMP("graphics/pokemon/kingdra/overworld.4bpp");
+    const u32 gObjectEventPic_KingdraSurfing[] = INCBIN_COMP("graphics/pokemon/kingdra/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Kingdra[] = INCBIN_U16("graphics/pokemon/kingdra/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Kingdra[] = INCBIN_U16("graphics/pokemon/kingdra/overworld_shiny.gbapal");
@@ -4815,6 +4851,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Goldeen[] = INCBIN_COMP("graphics/pokemon/goldeen/overworld.4bpp");
+    const u32 gObjectEventPic_GoldeenSurfing[] = INCBIN_COMP("graphics/pokemon/goldeen/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Goldeen[] = INCBIN_U16("graphics/pokemon/goldeen/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Goldeen[] = INCBIN_U16("graphics/pokemon/goldeen/overworld_shiny.gbapal");
@@ -4850,6 +4887,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Seaking[] = INCBIN_COMP("graphics/pokemon/seaking/overworld.4bpp");
+    const u32 gObjectEventPic_SeakingSurfing[] = INCBIN_COMP("graphics/pokemon/seaking/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Seaking[] = INCBIN_U16("graphics/pokemon/seaking/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Seaking[] = INCBIN_U16("graphics/pokemon/seaking/overworld_shiny.gbapal");
@@ -4887,6 +4925,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Staryu[] = INCBIN_COMP("graphics/pokemon/staryu/overworld.4bpp");
+    const u32 gObjectEventPic_StaryuSurfing[] = INCBIN_COMP("graphics/pokemon/staryu/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Staryu[] = INCBIN_U16("graphics/pokemon/staryu/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Staryu[] = INCBIN_U16("graphics/pokemon/staryu/overworld_shiny.gbapal");
@@ -4914,6 +4953,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Starmie[] = INCBIN_COMP("graphics/pokemon/starmie/overworld.4bpp");
+    const u32 gObjectEventPic_StarmieSurfing[] = INCBIN_COMP("graphics/pokemon/starmie/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Starmie[] = INCBIN_U16("graphics/pokemon/starmie/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Starmie[] = INCBIN_U16("graphics/pokemon/starmie/overworld_shiny.gbapal");
@@ -5380,6 +5420,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Tauros[] = INCBIN_COMP("graphics/pokemon/tauros/overworld.4bpp");
+    const u32 gObjectEventPic_TaurosSurfing[] = INCBIN_COMP("graphics/pokemon/tauros/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Tauros[] = INCBIN_U16("graphics/pokemon/tauros/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Tauros[] = INCBIN_U16("graphics/pokemon/tauros/overworld_shiny.gbapal");
@@ -5409,6 +5450,9 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u32 gObjectEventPic_TaurosPaldeaCombat[] = INCBIN_COMP("graphics/pokemon/tauros/paldea_combat/overworld.4bpp");
     const u32 gObjectEventPic_TaurosPaldeaBlaze[] = INCBIN_COMP("graphics/pokemon/tauros/paldea_blaze/overworld.4bpp");
     const u32 gObjectEventPic_TaurosPaldeaAqua[] = INCBIN_COMP("graphics/pokemon/tauros/paldea_aqua/overworld.4bpp");
+    const u32 gObjectEventPic_TaurosPaldeaCombatSurfing[] = INCBIN_COMP("graphics/pokemon/tauros/paldea_combat/surfing.4bpp");
+    const u32 gObjectEventPic_TaurosPaldeaBlazeSurfing[] = INCBIN_COMP("graphics/pokemon/tauros/paldea_blaze/surfing.4bpp");
+    const u32 gObjectEventPic_TaurosPaldeaAquaSurfing[] = INCBIN_COMP("graphics/pokemon/tauros/paldea_aqua/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_TaurosPaldeaCombat[] = INCBIN_U16("graphics/pokemon/tauros/paldea_combat/overworld_normal.gbapal");
     const u16 gOverworldPalette_TaurosPaldeaBlaze[] = INCBIN_U16("graphics/pokemon/tauros/paldea_blaze/overworld_normal.gbapal");
@@ -5478,6 +5522,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Gyarados[] = INCBIN_COMP("graphics/pokemon/gyarados/overworld.4bpp");
+    const u32 gObjectEventPic_GyaradosSurfing[] = INCBIN_COMP("graphics/pokemon/gyarados/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Gyarados[] = INCBIN_U16("graphics/pokemon/gyarados/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Gyarados[] = INCBIN_U16("graphics/pokemon/gyarados/overworld_shiny.gbapal");
@@ -5530,6 +5575,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Lapras[] = INCBIN_COMP("graphics/pokemon/lapras/overworld.4bpp");
+    const u32 gObjectEventPic_LaprasSurfing[] = INCBIN_COMP("graphics/pokemon/lapras/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Lapras[] = INCBIN_U16("graphics/pokemon/lapras/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Lapras[] = INCBIN_U16("graphics/pokemon/lapras/overworld_shiny.gbapal");
@@ -5658,6 +5704,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Vaporeon[] = INCBIN_COMP("graphics/pokemon/vaporeon/overworld.4bpp");
+    const u32 gObjectEventPic_VaporeonSurfing[] = INCBIN_COMP("graphics/pokemon/vaporeon/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Vaporeon[] = INCBIN_U16("graphics/pokemon/vaporeon/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Vaporeon[] = INCBIN_U16("graphics/pokemon/vaporeon/overworld_shiny.gbapal");
@@ -5925,6 +5972,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Omanyte[] = INCBIN_COMP("graphics/pokemon/omanyte/overworld.4bpp");
+    const u32 gObjectEventPic_OmanyteSurfing[] = INCBIN_COMP("graphics/pokemon/omanyte/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Omanyte[] = INCBIN_U16("graphics/pokemon/omanyte/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Omanyte[] = INCBIN_U16("graphics/pokemon/omanyte/overworld_shiny.gbapal");
@@ -5952,6 +6000,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Omastar[] = INCBIN_COMP("graphics/pokemon/omastar/overworld.4bpp");
+    const u32 gObjectEventPic_OmastarSurfing[] = INCBIN_COMP("graphics/pokemon/omastar/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Omastar[] = INCBIN_U16("graphics/pokemon/omastar/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Omastar[] = INCBIN_U16("graphics/pokemon/omastar/overworld_shiny.gbapal");
@@ -5981,6 +6030,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Kabuto[] = INCBIN_COMP("graphics/pokemon/kabuto/overworld.4bpp");
+    const u32 gObjectEventPic_KabutoSurfing[] = INCBIN_COMP("graphics/pokemon/kabuto/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Kabuto[] = INCBIN_U16("graphics/pokemon/kabuto/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Kabuto[] = INCBIN_U16("graphics/pokemon/kabuto/overworld_shiny.gbapal");
@@ -6008,6 +6058,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Kabutops[] = INCBIN_COMP("graphics/pokemon/kabutops/overworld.4bpp");
+    const u32 gObjectEventPic_KabutopsSurfing[] = INCBIN_COMP("graphics/pokemon/kabutops/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Kabutops[] = INCBIN_U16("graphics/pokemon/kabutops/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Kabutops[] = INCBIN_U16("graphics/pokemon/kabutops/overworld_shiny.gbapal");
@@ -6071,6 +6122,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Munchlax[] = INCBIN_COMP("graphics/pokemon/munchlax/overworld.4bpp");
+    const u32 gObjectEventPic_MunchlaxSurfing[] = INCBIN_COMP("graphics/pokemon/munchlax/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Munchlax[] = INCBIN_U16("graphics/pokemon/munchlax/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Munchlax[] = INCBIN_U16("graphics/pokemon/munchlax/overworld_shiny.gbapal");
@@ -6099,6 +6151,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Snorlax[] = INCBIN_COMP("graphics/pokemon/snorlax/overworld.4bpp");
+    const u32 gObjectEventPic_SnorlaxSurfing[] = INCBIN_COMP("graphics/pokemon/snorlax/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Snorlax[] = INCBIN_U16("graphics/pokemon/snorlax/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Snorlax[] = INCBIN_U16("graphics/pokemon/snorlax/overworld_shiny.gbapal");
@@ -6275,6 +6328,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Dratini[] = INCBIN_COMP("graphics/pokemon/dratini/overworld.4bpp");
+    const u32 gObjectEventPic_DratiniSurfing[] = INCBIN_COMP("graphics/pokemon/dratini/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Dratini[] = INCBIN_U16("graphics/pokemon/dratini/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Dratini[] = INCBIN_U16("graphics/pokemon/dratini/overworld_shiny.gbapal");
@@ -6302,6 +6356,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Dragonair[] = INCBIN_COMP("graphics/pokemon/dragonair/overworld.4bpp");
+    const u32 gObjectEventPic_DragonairSurfing[] = INCBIN_COMP("graphics/pokemon/dragonair/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Dragonair[] = INCBIN_U16("graphics/pokemon/dragonair/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Dragonair[] = INCBIN_U16("graphics/pokemon/dragonair/overworld_shiny.gbapal");
@@ -6329,6 +6384,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Dragonite[] = INCBIN_COMP("graphics/pokemon/dragonite/overworld.4bpp");
+    const u32 gObjectEventPic_DragoniteSurfing[] = INCBIN_COMP("graphics/pokemon/dragonite/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Dragonite[] = INCBIN_U16("graphics/pokemon/dragonite/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Dragonite[] = INCBIN_U16("graphics/pokemon/dragonite/overworld_shiny.gbapal");
@@ -6416,6 +6472,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Mew[] = INCBIN_COMP("graphics/pokemon/mew/overworld.4bpp");
+    const u32 gObjectEventPic_MewSurfing[] = INCBIN_COMP("graphics/pokemon/mew/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Mew[] = INCBIN_U16("graphics/pokemon/mew/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Mew[] = INCBIN_U16("graphics/pokemon/mew/overworld_shiny.gbapal");
@@ -6634,6 +6691,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Totodile[] = INCBIN_COMP("graphics/pokemon/totodile/overworld.4bpp");
+    const u32 gObjectEventPic_TotodileSurfing[] = INCBIN_COMP("graphics/pokemon/totodile/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Totodile[] = INCBIN_U16("graphics/pokemon/totodile/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Totodile[] = INCBIN_U16("graphics/pokemon/totodile/overworld_shiny.gbapal");
@@ -6661,6 +6719,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Croconaw[] = INCBIN_COMP("graphics/pokemon/croconaw/overworld.4bpp");
+    const u32 gObjectEventPic_CroconawSurfing[] = INCBIN_COMP("graphics/pokemon/croconaw/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Croconaw[] = INCBIN_U16("graphics/pokemon/croconaw/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Croconaw[] = INCBIN_U16("graphics/pokemon/croconaw/overworld_shiny.gbapal");
@@ -6688,6 +6747,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Feraligatr[] = INCBIN_COMP("graphics/pokemon/feraligatr/overworld.4bpp");
+    const u32 gObjectEventPic_FeraligatrSurfing[] = INCBIN_COMP("graphics/pokemon/feraligatr/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Feraligatr[] = INCBIN_U16("graphics/pokemon/feraligatr/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Feraligatr[] = INCBIN_U16("graphics/pokemon/feraligatr/overworld_shiny.gbapal");
@@ -6717,6 +6777,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Sentret[] = INCBIN_COMP("graphics/pokemon/sentret/overworld.4bpp");
+    const u32 gObjectEventPic_SentretSurfing[] = INCBIN_COMP("graphics/pokemon/sentret/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Sentret[] = INCBIN_U16("graphics/pokemon/sentret/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Sentret[] = INCBIN_U16("graphics/pokemon/sentret/overworld_shiny.gbapal");
@@ -6744,6 +6805,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Furret[] = INCBIN_COMP("graphics/pokemon/furret/overworld.4bpp");
+    const u32 gObjectEventPic_FurretSurfing[] = INCBIN_COMP("graphics/pokemon/furret/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Furret[] = INCBIN_U16("graphics/pokemon/furret/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Furret[] = INCBIN_U16("graphics/pokemon/furret/overworld_shiny.gbapal");
@@ -6957,6 +7019,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Chinchou[] = INCBIN_COMP("graphics/pokemon/chinchou/overworld.4bpp");
+    const u32 gObjectEventPic_ChinchouSurfing[] = INCBIN_COMP("graphics/pokemon/chinchou/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Chinchou[] = INCBIN_U16("graphics/pokemon/chinchou/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Chinchou[] = INCBIN_U16("graphics/pokemon/chinchou/overworld_shiny.gbapal");
@@ -6984,6 +7047,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Lanturn[] = INCBIN_COMP("graphics/pokemon/lanturn/overworld.4bpp");
+    const u32 gObjectEventPic_LanturnSurfing[] = INCBIN_COMP("graphics/pokemon/lanturn/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Lanturn[] = INCBIN_U16("graphics/pokemon/lanturn/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Lanturn[] = INCBIN_U16("graphics/pokemon/lanturn/overworld_shiny.gbapal");
@@ -7250,6 +7314,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Azurill[] = INCBIN_COMP("graphics/pokemon/azurill/overworld.4bpp");
+    const u32 gObjectEventPic_AzurillSurfing[] = INCBIN_COMP("graphics/pokemon/azurill/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Azurill[] = INCBIN_U16("graphics/pokemon/azurill/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Azurill[] = INCBIN_U16("graphics/pokemon/azurill/overworld_shiny.gbapal");
@@ -7278,6 +7343,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Marill[] = INCBIN_COMP("graphics/pokemon/marill/overworld.4bpp");
+    const u32 gObjectEventPic_MarillSurfing[] = INCBIN_COMP("graphics/pokemon/marill/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Marill[] = INCBIN_U16("graphics/pokemon/marill/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Marill[] = INCBIN_U16("graphics/pokemon/marill/overworld_shiny.gbapal");
@@ -7305,6 +7371,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Azumarill[] = INCBIN_COMP("graphics/pokemon/azumarill/overworld.4bpp");
+    const u32 gObjectEventPic_AzumarillSurfing[] = INCBIN_COMP("graphics/pokemon/azumarill/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Azumarill[] = INCBIN_U16("graphics/pokemon/azumarill/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Azumarill[] = INCBIN_U16("graphics/pokemon/azumarill/overworld_shiny.gbapal");
@@ -7638,6 +7705,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Wooper[] = INCBIN_COMP("graphics/pokemon/wooper/overworld.4bpp");
+    const u32 gObjectEventPic_WooperSurfing[] = INCBIN_COMP("graphics/pokemon/wooper/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Wooper[] = INCBIN_U16("graphics/pokemon/wooper/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Wooper[] = INCBIN_U16("graphics/pokemon/wooper/overworld_shiny.gbapal");
@@ -7673,6 +7741,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Quagsire[] = INCBIN_COMP("graphics/pokemon/quagsire/overworld.4bpp");
+    const u32 gObjectEventPic_QuagsireSurfing[] = INCBIN_COMP("graphics/pokemon/quagsire/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Quagsire[] = INCBIN_U16("graphics/pokemon/quagsire/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Quagsire[] = INCBIN_U16("graphics/pokemon/quagsire/overworld_shiny.gbapal");
@@ -7695,6 +7764,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonIcon_WooperPaldea[] = INCBIN_U8("graphics/pokemon/wooper/paldea/icon.4bpp");
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_WooperPaldea[] = INCBIN_COMP("graphics/pokemon/wooper/paldea/overworld.4bpp");
+    const u32 gObjectEventPic_WooperPaldeaSurfing[] = INCBIN_COMP("graphics/pokemon/wooper/paldea/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_WooperPaldea[] = INCBIN_U16("graphics/pokemon/wooper/paldea/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_WooperPaldea[] = INCBIN_U16("graphics/pokemon/wooper/paldea/overworld_shiny.gbapal");
@@ -8344,6 +8414,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Qwilfish[] = INCBIN_COMP("graphics/pokemon/qwilfish/overworld.4bpp");
+    const u32 gObjectEventPic_QwilfishSurfing[] = INCBIN_COMP("graphics/pokemon/qwilfish/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Qwilfish[] = INCBIN_U16("graphics/pokemon/qwilfish/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Qwilfish[] = INCBIN_U16("graphics/pokemon/qwilfish/overworld_shiny.gbapal");
@@ -8358,6 +8429,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonIcon_QwilfishHisui[] = INCBIN_U8("graphics/pokemon/qwilfish/hisui/icon.4bpp");
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_QwilfishHisui[] = INCBIN_COMP("graphics/pokemon/qwilfish/hisui/overworld.4bpp");
+    const u32 gObjectEventPic_QwilfishHisuiSurfing[] = INCBIN_COMP("graphics/pokemon/qwilfish/hisui/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_QwilfishHisui[] = INCBIN_U16("graphics/pokemon/qwilfish/hisui/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_QwilfishHisui[] = INCBIN_U16("graphics/pokemon/qwilfish/hisui/overworld_shiny.gbapal");
@@ -8485,6 +8557,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Sneasel[] = INCBIN_COMP("graphics/pokemon/sneasel/overworld.4bpp");
+    const u32 gObjectEventPic_SneaselSurfing[] = INCBIN_COMP("graphics/pokemon/sneasel/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Sneasel[] = INCBIN_U16("graphics/pokemon/sneasel/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Sneasel[] = INCBIN_U16("graphics/pokemon/sneasel/overworld_shiny.gbapal");
@@ -8510,6 +8583,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Weavile[] = INCBIN_COMP("graphics/pokemon/weavile/overworld.4bpp");
+    const u32 gObjectEventPic_WeavileSurfing[] = INCBIN_COMP("graphics/pokemon/weavile/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Weavile[] = INCBIN_U16("graphics/pokemon/weavile/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Weavile[] = INCBIN_U16("graphics/pokemon/weavile/overworld_shiny.gbapal");
@@ -8533,6 +8607,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonIcon_SneaselHisui[] = INCBIN_U8("graphics/pokemon/sneasel/hisui/icon.4bpp");
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_SneaselHisui[] = INCBIN_COMP("graphics/pokemon/sneasel/hisui/overworld.4bpp");
+    const u32 gObjectEventPic_SneaselHisuiSurfing[] = INCBIN_COMP("graphics/pokemon/sneasel/hisui/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_SneaselHisui[] = INCBIN_U16("graphics/pokemon/sneasel/hisui/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_SneaselHisui[] = INCBIN_U16("graphics/pokemon/sneasel/hisui/overworld_shiny.gbapal");
@@ -8827,6 +8902,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Corsola[] = INCBIN_COMP("graphics/pokemon/corsola/overworld.4bpp");
+    const u32 gObjectEventPic_CorsolaSurfing[] = INCBIN_COMP("graphics/pokemon/corsola/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Corsola[] = INCBIN_U16("graphics/pokemon/corsola/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Corsola[] = INCBIN_U16("graphics/pokemon/corsola/overworld_shiny.gbapal");
@@ -8841,6 +8917,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonIcon_CorsolaGalar[] = INCBIN_U8("graphics/pokemon/corsola/galar/icon.4bpp");
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_CorsolaGalar[] = INCBIN_COMP("graphics/pokemon/corsola/galar/overworld.4bpp");
+    const u32 gObjectEventPic_CorsolaGalarSurfing[] = INCBIN_COMP("graphics/pokemon/corsola/galar/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_CorsolaGalar[] = INCBIN_U16("graphics/pokemon/corsola/galar/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_CorsolaGalar[] = INCBIN_U16("graphics/pokemon/corsola/galar/overworld_shiny.gbapal");
@@ -8887,6 +8964,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Remoraid[] = INCBIN_COMP("graphics/pokemon/remoraid/overworld.4bpp");
+    const u32 gObjectEventPic_RemoraidSurfing[] = INCBIN_COMP("graphics/pokemon/remoraid/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Remoraid[] = INCBIN_U16("graphics/pokemon/remoraid/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Remoraid[] = INCBIN_U16("graphics/pokemon/remoraid/overworld_shiny.gbapal");
@@ -8914,6 +8992,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Octillery[] = INCBIN_COMP("graphics/pokemon/octillery/overworld.4bpp");
+    const u32 gObjectEventPic_OctillerySurfing[] = INCBIN_COMP("graphics/pokemon/octillery/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Octillery[] = INCBIN_U16("graphics/pokemon/octillery/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Octillery[] = INCBIN_U16("graphics/pokemon/octillery/overworld_shiny.gbapal");
@@ -8970,6 +9049,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Mantyke[] = INCBIN_COMP("graphics/pokemon/mantyke/overworld.4bpp");
+    const u32 gObjectEventPic_MantykeSurfing[] = INCBIN_COMP("graphics/pokemon/mantyke/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Mantyke[] = INCBIN_U16("graphics/pokemon/mantyke/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Mantyke[] = INCBIN_U16("graphics/pokemon/mantyke/overworld_shiny.gbapal");
@@ -8998,6 +9078,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Mantine[] = INCBIN_COMP("graphics/pokemon/mantine/overworld.4bpp");
+    const u32 gObjectEventPic_MantineSurfing[] = INCBIN_COMP("graphics/pokemon/mantine/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Mantine[] = INCBIN_U16("graphics/pokemon/mantine/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Mantine[] = INCBIN_U16("graphics/pokemon/mantine/overworld_shiny.gbapal");
@@ -9275,6 +9356,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Miltank[] = INCBIN_COMP("graphics/pokemon/miltank/overworld.4bpp");
+    const u32 gObjectEventPic_MiltankSurfing[] = INCBIN_COMP("graphics/pokemon/miltank/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Miltank[] = INCBIN_U16("graphics/pokemon/miltank/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Miltank[] = INCBIN_U16("graphics/pokemon/miltank/overworld_shiny.gbapal");
@@ -9362,6 +9444,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Suicune[] = INCBIN_COMP("graphics/pokemon/suicune/overworld.4bpp");
+    const u32 gObjectEventPic_SuicuneSurfing[] = INCBIN_COMP("graphics/pokemon/suicune/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Suicune[] = INCBIN_U16("graphics/pokemon/suicune/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Suicune[] = INCBIN_U16("graphics/pokemon/suicune/overworld_shiny.gbapal");
@@ -9445,6 +9528,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Tyranitar[] = INCBIN_COMP("graphics/pokemon/tyranitar/overworld.4bpp");
+    const u32 gObjectEventPic_TyranitarSurfing[] = INCBIN_COMP("graphics/pokemon/tyranitar/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Tyranitar[] = INCBIN_U16("graphics/pokemon/tyranitar/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Tyranitar[] = INCBIN_U16("graphics/pokemon/tyranitar/overworld_shiny.gbapal");
@@ -9489,6 +9573,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Lugia[] = INCBIN_COMP("graphics/pokemon/lugia/overworld.4bpp");
+    const u32 gObjectEventPic_LugiaSurfing[] = INCBIN_COMP("graphics/pokemon/lugia/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Lugia[] = INCBIN_U16("graphics/pokemon/lugia/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Lugia[] = INCBIN_U16("graphics/pokemon/lugia/overworld_shiny.gbapal");
@@ -9795,6 +9880,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Mudkip[] = INCBIN_COMP("graphics/pokemon/mudkip/overworld.4bpp");
+    const u32 gObjectEventPic_MudkipSurfing[] = INCBIN_COMP("graphics/pokemon/mudkip/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Mudkip[] = INCBIN_U16("graphics/pokemon/mudkip/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Mudkip[] = INCBIN_U16("graphics/pokemon/mudkip/overworld_shiny.gbapal");
@@ -9822,6 +9908,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Marshtomp[] = INCBIN_COMP("graphics/pokemon/marshtomp/overworld.4bpp");
+    const u32 gObjectEventPic_MarshtompSurfing[] = INCBIN_COMP("graphics/pokemon/marshtomp/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Marshtomp[] = INCBIN_U16("graphics/pokemon/marshtomp/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Marshtomp[] = INCBIN_U16("graphics/pokemon/marshtomp/overworld_shiny.gbapal");
@@ -9849,6 +9936,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Swampert[] = INCBIN_COMP("graphics/pokemon/swampert/overworld.4bpp");
+    const u32 gObjectEventPic_SwampertSurfing[] = INCBIN_COMP("graphics/pokemon/swampert/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Swampert[] = INCBIN_U16("graphics/pokemon/swampert/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Swampert[] = INCBIN_U16("graphics/pokemon/swampert/overworld_shiny.gbapal");
@@ -9949,6 +10037,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Zigzagoon[] = INCBIN_COMP("graphics/pokemon/zigzagoon/overworld.4bpp");
+    const u32 gObjectEventPic_ZigzagoonSurfing[] = INCBIN_COMP("graphics/pokemon/zigzagoon/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Zigzagoon[] = INCBIN_U16("graphics/pokemon/zigzagoon/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Zigzagoon[] = INCBIN_U16("graphics/pokemon/zigzagoon/overworld_shiny.gbapal");
@@ -9976,6 +10065,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Linoone[] = INCBIN_COMP("graphics/pokemon/linoone/overworld.4bpp");
+    const u32 gObjectEventPic_LinooneSurfing[] = INCBIN_COMP("graphics/pokemon/linoone/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Linoone[] = INCBIN_U16("graphics/pokemon/linoone/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Linoone[] = INCBIN_U16("graphics/pokemon/linoone/overworld_shiny.gbapal");
@@ -9990,6 +10080,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonIcon_ZigzagoonGalar[] = INCBIN_U8("graphics/pokemon/zigzagoon/galar/icon.4bpp");
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_ZigzagoonGalar[] = INCBIN_COMP("graphics/pokemon/zigzagoon/galar/overworld.4bpp");
+    const u32 gObjectEventPic_ZigzagoonGalarSurfing[] = INCBIN_COMP("graphics/pokemon/zigzagoon/galar/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_ZigzagoonGalar[] = INCBIN_U16("graphics/pokemon/zigzagoon/galar/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_ZigzagoonGalar[] = INCBIN_U16("graphics/pokemon/zigzagoon/galar/overworld_shiny.gbapal");
@@ -10003,6 +10094,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonIcon_LinooneGalar[] = INCBIN_U8("graphics/pokemon/linoone/galar/icon.4bpp");
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_LinooneGalar[] = INCBIN_COMP("graphics/pokemon/linoone/galar/overworld.4bpp");
+    const u32 gObjectEventPic_LinooneGalarSurfing[] = INCBIN_COMP("graphics/pokemon/linoone/galar/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_LinooneGalar[] = INCBIN_U16("graphics/pokemon/linoone/galar/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_LinooneGalar[] = INCBIN_U16("graphics/pokemon/linoone/galar/overworld_shiny.gbapal");
@@ -10202,6 +10294,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Lotad[] = INCBIN_COMP("graphics/pokemon/lotad/overworld.4bpp");
+    const u32 gObjectEventPic_LotadSurfing[] = INCBIN_COMP("graphics/pokemon/lotad/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Lotad[] = INCBIN_U16("graphics/pokemon/lotad/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Lotad[] = INCBIN_U16("graphics/pokemon/lotad/overworld_shiny.gbapal");
@@ -10229,6 +10322,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Lombre[] = INCBIN_COMP("graphics/pokemon/lombre/overworld.4bpp");
+    const u32 gObjectEventPic_LombreSurfing[] = INCBIN_COMP("graphics/pokemon/lombre/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Lombre[] = INCBIN_U16("graphics/pokemon/lombre/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Lombre[] = INCBIN_U16("graphics/pokemon/lombre/overworld_shiny.gbapal");
@@ -10260,6 +10354,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Ludicolo[] = INCBIN_COMP("graphics/pokemon/ludicolo/overworld.4bpp");
+    const u32 gObjectEventPic_LudicoloSurfing[] = INCBIN_COMP("graphics/pokemon/ludicolo/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Ludicolo[] = INCBIN_U16("graphics/pokemon/ludicolo/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Ludicolo[] = INCBIN_U16("graphics/pokemon/ludicolo/overworld_shiny.gbapal");
@@ -10452,6 +10547,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Wingull[] = INCBIN_COMP("graphics/pokemon/wingull/overworld.4bpp");
+    const u32 gObjectEventPic_WingullSurfing[] = INCBIN_COMP("graphics/pokemon/wingull/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Wingull[] = INCBIN_U16("graphics/pokemon/wingull/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Wingull[] = INCBIN_U16("graphics/pokemon/wingull/overworld_shiny.gbapal");
@@ -10479,6 +10575,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Pelipper[] = INCBIN_COMP("graphics/pokemon/pelipper/overworld.4bpp");
+    const u32 gObjectEventPic_PelipperSurfing[] = INCBIN_COMP("graphics/pokemon/pelipper/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Pelipper[] = INCBIN_U16("graphics/pokemon/pelipper/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Pelipper[] = INCBIN_U16("graphics/pokemon/pelipper/overworld_shiny.gbapal");
@@ -10639,6 +10736,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Surskit[] = INCBIN_COMP("graphics/pokemon/surskit/overworld.4bpp");
+    const u32 gObjectEventPic_SurskitSurfing[] = INCBIN_COMP("graphics/pokemon/surskit/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Surskit[] = INCBIN_U16("graphics/pokemon/surskit/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Surskit[] = INCBIN_U16("graphics/pokemon/surskit/overworld_shiny.gbapal");
@@ -10666,6 +10764,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Masquerain[] = INCBIN_COMP("graphics/pokemon/masquerain/overworld.4bpp");
+    const u32 gObjectEventPic_MasquerainSurfing[] = INCBIN_COMP("graphics/pokemon/masquerain/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Masquerain[] = INCBIN_U16("graphics/pokemon/masquerain/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Masquerain[] = INCBIN_U16("graphics/pokemon/masquerain/overworld_shiny.gbapal");
@@ -10975,6 +11074,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Exploud[] = INCBIN_COMP("graphics/pokemon/exploud/overworld.4bpp");
+    const u32 gObjectEventPic_ExploudSurfing[] = INCBIN_COMP("graphics/pokemon/exploud/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Exploud[] = INCBIN_U16("graphics/pokemon/exploud/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Exploud[] = INCBIN_U16("graphics/pokemon/exploud/overworld_shiny.gbapal");
@@ -11004,6 +11104,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Makuhita[] = INCBIN_COMP("graphics/pokemon/makuhita/overworld.4bpp");
+    const u32 gObjectEventPic_MakuhitaSurfing[] = INCBIN_COMP("graphics/pokemon/makuhita/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Makuhita[] = INCBIN_U16("graphics/pokemon/makuhita/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Makuhita[] = INCBIN_U16("graphics/pokemon/makuhita/overworld_shiny.gbapal");
@@ -11031,6 +11132,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Hariyama[] = INCBIN_COMP("graphics/pokemon/hariyama/overworld.4bpp");
+    const u32 gObjectEventPic_HariyamaSurfing[] = INCBIN_COMP("graphics/pokemon/hariyama/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Hariyama[] = INCBIN_U16("graphics/pokemon/hariyama/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Hariyama[] = INCBIN_U16("graphics/pokemon/hariyama/overworld_shiny.gbapal");
@@ -11282,6 +11384,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Lairon[] = INCBIN_COMP("graphics/pokemon/lairon/overworld.4bpp");
+    const u32 gObjectEventPic_LaironSurfing[] = INCBIN_COMP("graphics/pokemon/lairon/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Lairon[] = INCBIN_U16("graphics/pokemon/lairon/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Lairon[] = INCBIN_U16("graphics/pokemon/lairon/overworld_shiny.gbapal");
@@ -11309,6 +11412,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Aggron[] = INCBIN_COMP("graphics/pokemon/aggron/overworld.4bpp");
+    const u32 gObjectEventPic_AggronSurfing[] = INCBIN_COMP("graphics/pokemon/aggron/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Aggron[] = INCBIN_U16("graphics/pokemon/aggron/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Aggron[] = INCBIN_U16("graphics/pokemon/aggron/overworld_shiny.gbapal");
@@ -11778,6 +11882,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Carvanha[] = INCBIN_COMP("graphics/pokemon/carvanha/overworld.4bpp");
+    const u32 gObjectEventPic_CarvanhaSurfing[] = INCBIN_COMP("graphics/pokemon/carvanha/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Carvanha[] = INCBIN_U16("graphics/pokemon/carvanha/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Carvanha[] = INCBIN_U16("graphics/pokemon/carvanha/overworld_shiny.gbapal");
@@ -11805,6 +11910,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Sharpedo[] = INCBIN_COMP("graphics/pokemon/sharpedo/overworld.4bpp");
+    const u32 gObjectEventPic_SharpedoSurfing[] = INCBIN_COMP("graphics/pokemon/sharpedo/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Sharpedo[] = INCBIN_U16("graphics/pokemon/sharpedo/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Sharpedo[] = INCBIN_U16("graphics/pokemon/sharpedo/overworld_shiny.gbapal");
@@ -11849,6 +11955,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Wailmer[] = INCBIN_COMP("graphics/pokemon/wailmer/overworld.4bpp");
+    const u32 gObjectEventPic_WailmerSurfing[] = INCBIN_COMP("graphics/pokemon/wailmer/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Wailmer[] = INCBIN_U16("graphics/pokemon/wailmer/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Wailmer[] = INCBIN_U16("graphics/pokemon/wailmer/overworld_shiny.gbapal");
@@ -11876,6 +11983,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Wailord[] = INCBIN_COMP("graphics/pokemon/wailord/overworld.4bpp");
+    const u32 gObjectEventPic_WailordSurfing[] = INCBIN_COMP("graphics/pokemon/wailord/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Wailord[] = INCBIN_U16("graphics/pokemon/wailord/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Wailord[] = INCBIN_U16("graphics/pokemon/wailord/overworld_shiny.gbapal");
@@ -12312,6 +12420,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Zangoose[] = INCBIN_COMP("graphics/pokemon/zangoose/overworld.4bpp");
+    const u32 gObjectEventPic_ZangooseSurfing[] = INCBIN_COMP("graphics/pokemon/zangoose/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Zangoose[] = INCBIN_U16("graphics/pokemon/zangoose/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Zangoose[] = INCBIN_U16("graphics/pokemon/zangoose/overworld_shiny.gbapal");
@@ -12428,6 +12537,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Barboach[] = INCBIN_COMP("graphics/pokemon/barboach/overworld.4bpp");
+    const u32 gObjectEventPic_BarboachSurfing[] = INCBIN_COMP("graphics/pokemon/barboach/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Barboach[] = INCBIN_U16("graphics/pokemon/barboach/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Barboach[] = INCBIN_U16("graphics/pokemon/barboach/overworld_shiny.gbapal");
@@ -12455,6 +12565,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Whiscash[] = INCBIN_COMP("graphics/pokemon/whiscash/overworld.4bpp");
+    const u32 gObjectEventPic_WhiscashSurfing[] = INCBIN_COMP("graphics/pokemon/whiscash/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Whiscash[] = INCBIN_U16("graphics/pokemon/whiscash/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Whiscash[] = INCBIN_U16("graphics/pokemon/whiscash/overworld_shiny.gbapal");
@@ -12484,6 +12595,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Corphish[] = INCBIN_COMP("graphics/pokemon/corphish/overworld.4bpp");
+    const u32 gObjectEventPic_CorphishSurfing[] = INCBIN_COMP("graphics/pokemon/corphish/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Corphish[] = INCBIN_U16("graphics/pokemon/corphish/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Corphish[] = INCBIN_U16("graphics/pokemon/corphish/overworld_shiny.gbapal");
@@ -12511,6 +12623,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Crawdaunt[] = INCBIN_COMP("graphics/pokemon/crawdaunt/overworld.4bpp");
+    const u32 gObjectEventPic_CrawdauntSurfing[] = INCBIN_COMP("graphics/pokemon/crawdaunt/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Crawdaunt[] = INCBIN_U16("graphics/pokemon/crawdaunt/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Crawdaunt[] = INCBIN_U16("graphics/pokemon/crawdaunt/overworld_shiny.gbapal");
@@ -12708,6 +12821,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Feebas[] = INCBIN_COMP("graphics/pokemon/feebas/overworld.4bpp");
+    const u32 gObjectEventPic_FeebasSurfing[] = INCBIN_COMP("graphics/pokemon/feebas/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Feebas[] = INCBIN_U16("graphics/pokemon/feebas/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Feebas[] = INCBIN_U16("graphics/pokemon/feebas/overworld_shiny.gbapal");
@@ -12735,6 +12849,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Milotic[] = INCBIN_COMP("graphics/pokemon/milotic/overworld.4bpp");
+    const u32 gObjectEventPic_MiloticSurfing[] = INCBIN_COMP("graphics/pokemon/milotic/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Milotic[] = INCBIN_U16("graphics/pokemon/milotic/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Milotic[] = INCBIN_U16("graphics/pokemon/milotic/overworld_shiny.gbapal");
@@ -13202,6 +13317,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Spheal[] = INCBIN_COMP("graphics/pokemon/spheal/overworld.4bpp");
+    const u32 gObjectEventPic_SphealSurfing[] = INCBIN_COMP("graphics/pokemon/spheal/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Spheal[] = INCBIN_U16("graphics/pokemon/spheal/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Spheal[] = INCBIN_U16("graphics/pokemon/spheal/overworld_shiny.gbapal");
@@ -13229,6 +13345,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Sealeo[] = INCBIN_COMP("graphics/pokemon/sealeo/overworld.4bpp");
+    const u32 gObjectEventPic_SealeoSurfing[] = INCBIN_COMP("graphics/pokemon/sealeo/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Sealeo[] = INCBIN_U16("graphics/pokemon/sealeo/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Sealeo[] = INCBIN_U16("graphics/pokemon/sealeo/overworld_shiny.gbapal");
@@ -13256,6 +13373,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Walrein[] = INCBIN_COMP("graphics/pokemon/walrein/overworld.4bpp");
+    const u32 gObjectEventPic_WalreinSurfing[] = INCBIN_COMP("graphics/pokemon/walrein/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Walrein[] = INCBIN_U16("graphics/pokemon/walrein/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Walrein[] = INCBIN_U16("graphics/pokemon/walrein/overworld_shiny.gbapal");
@@ -13285,6 +13403,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Clamperl[] = INCBIN_COMP("graphics/pokemon/clamperl/overworld.4bpp");
+    const u32 gObjectEventPic_ClamperlSurfing[] = INCBIN_COMP("graphics/pokemon/clamperl/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Clamperl[] = INCBIN_U16("graphics/pokemon/clamperl/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Clamperl[] = INCBIN_U16("graphics/pokemon/clamperl/overworld_shiny.gbapal");
@@ -13312,6 +13431,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Huntail[] = INCBIN_COMP("graphics/pokemon/huntail/overworld.4bpp");
+    const u32 gObjectEventPic_HuntailSurfing[] = INCBIN_COMP("graphics/pokemon/huntail/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Huntail[] = INCBIN_U16("graphics/pokemon/huntail/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Huntail[] = INCBIN_U16("graphics/pokemon/huntail/overworld_shiny.gbapal");
@@ -13339,6 +13459,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Gorebyss[] = INCBIN_COMP("graphics/pokemon/gorebyss/overworld.4bpp");
+    const u32 gObjectEventPic_GorebyssSurfing[] = INCBIN_COMP("graphics/pokemon/gorebyss/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Gorebyss[] = INCBIN_U16("graphics/pokemon/gorebyss/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Gorebyss[] = INCBIN_U16("graphics/pokemon/gorebyss/overworld_shiny.gbapal");
@@ -13368,6 +13489,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Relicanth[] = INCBIN_COMP("graphics/pokemon/relicanth/overworld.4bpp");
+    const u32 gObjectEventPic_RelicanthSurfing[] = INCBIN_COMP("graphics/pokemon/relicanth/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Relicanth[] = INCBIN_U16("graphics/pokemon/relicanth/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Relicanth[] = INCBIN_U16("graphics/pokemon/relicanth/overworld_shiny.gbapal");
@@ -13405,6 +13527,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Luvdisc[] = INCBIN_COMP("graphics/pokemon/luvdisc/overworld.4bpp");
+    const u32 gObjectEventPic_LuvdiscSurfing[] = INCBIN_COMP("graphics/pokemon/luvdisc/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Luvdisc[] = INCBIN_U16("graphics/pokemon/luvdisc/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Luvdisc[] = INCBIN_U16("graphics/pokemon/luvdisc/overworld_shiny.gbapal");
@@ -13719,6 +13842,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Latias[] = INCBIN_COMP("graphics/pokemon/latias/overworld.4bpp");
+    const u32 gObjectEventPic_LatiasSurfing[] = INCBIN_COMP("graphics/pokemon/latias/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Latias[] = INCBIN_U16("graphics/pokemon/latias/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Latias[] = INCBIN_U16("graphics/pokemon/latias/overworld_shiny.gbapal");
@@ -13763,6 +13887,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Latios[] = INCBIN_COMP("graphics/pokemon/latios/overworld.4bpp");
+    const u32 gObjectEventPic_LatiosSurfing[] = INCBIN_COMP("graphics/pokemon/latios/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Latios[] = INCBIN_U16("graphics/pokemon/latios/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Latios[] = INCBIN_U16("graphics/pokemon/latios/overworld_shiny.gbapal");
@@ -13807,6 +13932,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Kyogre[] = INCBIN_COMP("graphics/pokemon/kyogre/overworld.4bpp");
+    const u32 gObjectEventPic_KyogreSurfing[] = INCBIN_COMP("graphics/pokemon/kyogre/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Kyogre[] = INCBIN_U16("graphics/pokemon/kyogre/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Kyogre[] = INCBIN_U16("graphics/pokemon/kyogre/overworld_shiny.gbapal");
@@ -13895,6 +14021,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Rayquaza[] = INCBIN_COMP("graphics/pokemon/rayquaza/overworld.4bpp");
+    const u32 gObjectEventPic_RayquazaSurfing[] = INCBIN_COMP("graphics/pokemon/rayquaza/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Rayquaza[] = INCBIN_U16("graphics/pokemon/rayquaza/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Rayquaza[] = INCBIN_U16("graphics/pokemon/rayquaza/overworld_shiny.gbapal");
@@ -14114,6 +14241,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Piplup[] = INCBIN_COMP("graphics/pokemon/piplup/overworld.4bpp");
+    const u32 gObjectEventPic_PiplupSurfing[] = INCBIN_COMP("graphics/pokemon/piplup/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Piplup[] = INCBIN_U16("graphics/pokemon/piplup/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Piplup[] = INCBIN_U16("graphics/pokemon/piplup/overworld_shiny.gbapal");
@@ -14130,6 +14258,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Prinplup[] = INCBIN_COMP("graphics/pokemon/prinplup/overworld.4bpp");
+    const u32 gObjectEventPic_PrinplupSurfing[] = INCBIN_COMP("graphics/pokemon/prinplup/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Prinplup[] = INCBIN_U16("graphics/pokemon/prinplup/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Prinplup[] = INCBIN_U16("graphics/pokemon/prinplup/overworld_shiny.gbapal");
@@ -14146,6 +14275,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Empoleon[] = INCBIN_COMP("graphics/pokemon/empoleon/overworld.4bpp");
+    const u32 gObjectEventPic_EmpoleonSurfing[] = INCBIN_COMP("graphics/pokemon/empoleon/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Empoleon[] = INCBIN_U16("graphics/pokemon/empoleon/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Empoleon[] = INCBIN_U16("graphics/pokemon/empoleon/overworld_shiny.gbapal");
@@ -14261,6 +14391,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Bibarel[] = INCBIN_COMP("graphics/pokemon/bibarel/overworld.4bpp");
+    const u32 gObjectEventPic_BibarelSurfing[] = INCBIN_COMP("graphics/pokemon/bibarel/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Bibarel[] = INCBIN_U16("graphics/pokemon/bibarel/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Bibarel[] = INCBIN_U16("graphics/pokemon/bibarel/overworld_shiny.gbapal");
@@ -14426,6 +14557,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Rampardos[] = INCBIN_COMP("graphics/pokemon/rampardos/overworld.4bpp");
+    const u32 gObjectEventPic_RampardosSurfing[] = INCBIN_COMP("graphics/pokemon/rampardos/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Rampardos[] = INCBIN_U16("graphics/pokemon/rampardos/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Rampardos[] = INCBIN_U16("graphics/pokemon/rampardos/overworld_shiny.gbapal");
@@ -14633,6 +14765,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Buizel[] = INCBIN_COMP("graphics/pokemon/buizel/overworld.4bpp");
+    const u32 gObjectEventPic_BuizelSurfing[] = INCBIN_COMP("graphics/pokemon/buizel/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Buizel[] = INCBIN_U16("graphics/pokemon/buizel/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Buizel[] = INCBIN_U16("graphics/pokemon/buizel/overworld_shiny.gbapal");
@@ -14656,6 +14789,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Floatzel[] = INCBIN_COMP("graphics/pokemon/floatzel/overworld.4bpp");
+    const u32 gObjectEventPic_FloatzelSurfing[] = INCBIN_COMP("graphics/pokemon/floatzel/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Floatzel[] = INCBIN_U16("graphics/pokemon/floatzel/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Floatzel[] = INCBIN_U16("graphics/pokemon/floatzel/overworld_shiny.gbapal");
@@ -14733,6 +14867,8 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_ShellosWestSea[] = INCBIN_COMP("graphics/pokemon/shellos/overworld.4bpp");
     const u32 gObjectEventPic_ShellosEast[] = INCBIN_COMP("graphics/pokemon/shellos/east/overworld.4bpp");
+    const u32 gObjectEventPic_ShellosWestSeaSurfing[] = INCBIN_COMP("graphics/pokemon/shellos/surfing.4bpp");
+    const u32 gObjectEventPic_ShellosEastSurfing[] = INCBIN_COMP("graphics/pokemon/shellos/east/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_ShellosWestSea[] = INCBIN_U16("graphics/pokemon/shellos/overworld_normal.gbapal");
     const u16 gOverworldPalette_ShellosEast[] = INCBIN_U16("graphics/pokemon/shellos/east/overworld_normal.gbapal");
@@ -14758,6 +14894,8 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_GastrodonWestSea[] = INCBIN_COMP("graphics/pokemon/gastrodon/overworld.4bpp");
     const u32 gObjectEventPic_GastrodonEast[] = INCBIN_COMP("graphics/pokemon/gastrodon/east/overworld.4bpp");
+    const u32 gObjectEventPic_GastrodonWestSeaSurfing[] = INCBIN_COMP("graphics/pokemon/gastrodon/surfing.4bpp");
+    const u32 gObjectEventPic_GastrodonEastSurfing[] = INCBIN_COMP("graphics/pokemon/gastrodon/east/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_GastrodonWestSea[] = INCBIN_U16("graphics/pokemon/gastrodon/overworld_normal.gbapal");
     const u16 gOverworldPalette_GastrodonEast[] = INCBIN_U16("graphics/pokemon/gastrodon/east/overworld_normal.gbapal");
@@ -15047,6 +15185,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Garchomp[] = INCBIN_COMP("graphics/pokemon/garchomp/overworld.4bpp");
+    const u32 gObjectEventPic_GarchompSurfing[] = INCBIN_COMP("graphics/pokemon/garchomp/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Garchomp[] = INCBIN_U16("graphics/pokemon/garchomp/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Garchomp[] = INCBIN_U16("graphics/pokemon/garchomp/overworld_shiny.gbapal");
@@ -15297,6 +15436,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Finneon[] = INCBIN_COMP("graphics/pokemon/finneon/overworld.4bpp");
+    const u32 gObjectEventPic_FinneonSurfing[] = INCBIN_COMP("graphics/pokemon/finneon/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Finneon[] = INCBIN_U16("graphics/pokemon/finneon/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Finneon[] = INCBIN_U16("graphics/pokemon/finneon/overworld_shiny.gbapal");
@@ -15321,6 +15461,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Lumineon[] = INCBIN_COMP("graphics/pokemon/lumineon/overworld.4bpp");
+    const u32 gObjectEventPic_LumineonSurfing[] = INCBIN_COMP("graphics/pokemon/lumineon/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Lumineon[] = INCBIN_U16("graphics/pokemon/lumineon/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Lumineon[] = INCBIN_U16("graphics/pokemon/lumineon/overworld_shiny.gbapal");
@@ -15562,6 +15703,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Palkia[] = INCBIN_COMP("graphics/pokemon/palkia/overworld.4bpp");
     const u32 gObjectEventPic_PalkiaFlying[] = INCBIN_COMP("graphics/pokemon/palkia/ow_flying.4bpp");
+    const u32 gObjectEventPic_PalkiaSurfing[] = INCBIN_COMP("graphics/pokemon/palkia/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Palkia[] = INCBIN_U16("graphics/pokemon/palkia/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Palkia[] = INCBIN_U16("graphics/pokemon/palkia/overworld_shiny.gbapal");
@@ -15681,6 +15823,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Phione[] = INCBIN_COMP("graphics/pokemon/phione/overworld.4bpp");
+    const u32 gObjectEventPic_PhioneSurfing[] = INCBIN_COMP("graphics/pokemon/phione/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Phione[] = INCBIN_U16("graphics/pokemon/phione/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Phione[] = INCBIN_U16("graphics/pokemon/phione/overworld_shiny.gbapal");
@@ -15697,6 +15840,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Manaphy[] = INCBIN_COMP("graphics/pokemon/manaphy/overworld.4bpp");
+    const u32 gObjectEventPic_ManaphySurfing[] = INCBIN_COMP("graphics/pokemon/manaphy/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Manaphy[] = INCBIN_U16("graphics/pokemon/manaphy/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Manaphy[] = INCBIN_U16("graphics/pokemon/manaphy/overworld_shiny.gbapal");
@@ -15853,6 +15997,25 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u32 gObjectEventPic_ArceusDragon[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
     const u32 gObjectEventPic_ArceusDark[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
     const u32 gObjectEventPic_ArceusFairy[] = INCBIN_COMP("graphics/pokemon/arceus/overworld.4bpp");
+    //surfing
+    const u32 gObjectEventPic_ArceusSurfingNormal[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingFighting[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingFlying[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingPoison[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingGround[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingRock[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingBug[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingGhost[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingSteel[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingFire[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingWater[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingGrass[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingElectric[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingPsychic[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingIce[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingDragon[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingDark[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
+    const u32 gObjectEventPic_ArceusSurfingFairy[] = INCBIN_COMP("graphics/pokemon/arceus/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_ArceusNormal[] = INCBIN_U16("graphics/pokemon/arceus/overworld_normal.gbapal");
     const u16 gOverworldPalette_ArceusFighting[] = INCBIN_U16("graphics/pokemon/arceus/fighting/overworld_normal.gbapal");
@@ -16023,6 +16186,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Oshawott[] = INCBIN_COMP("graphics/pokemon/oshawott/overworld.4bpp");
+    const u32 gObjectEventPic_OshawottSurfing[] = INCBIN_COMP("graphics/pokemon/oshawott/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Oshawott[] = INCBIN_U16("graphics/pokemon/oshawott/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Oshawott[] = INCBIN_U16("graphics/pokemon/oshawott/overworld_shiny.gbapal");
@@ -16039,6 +16203,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Dewott[] = INCBIN_COMP("graphics/pokemon/dewott/overworld.4bpp");
+    const u32 gObjectEventPic_DewottSurfing[] = INCBIN_COMP("graphics/pokemon/dewott/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Dewott[] = INCBIN_U16("graphics/pokemon/dewott/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Dewott[] = INCBIN_U16("graphics/pokemon/dewott/overworld_shiny.gbapal");
@@ -16055,6 +16220,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Samurott[] = INCBIN_COMP("graphics/pokemon/samurott/overworld.4bpp");
+    const u32 gObjectEventPic_SamurottSurfing[] = INCBIN_COMP("graphics/pokemon/samurott/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Samurott[] = INCBIN_U16("graphics/pokemon/samurott/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Samurott[] = INCBIN_U16("graphics/pokemon/samurott/overworld_shiny.gbapal");
@@ -16069,6 +16235,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonIcon_SamurottHisui[] = INCBIN_U8("graphics/pokemon/samurott/hisui/icon.4bpp");
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_SamurottHisui[] = INCBIN_COMP("graphics/pokemon/samurott/hisui/overworld.4bpp");
+    const u32 gObjectEventPic_SamurottHisuiSurfing[] = INCBIN_COMP("graphics/pokemon/samurott/hisui/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_SamurottHisui[] = INCBIN_U16("graphics/pokemon/samurott/hisui/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_SamurottHisui[] = INCBIN_U16("graphics/pokemon/samurott/hisui/overworld_shiny.gbapal");
@@ -16138,6 +16305,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Herdier[] = INCBIN_COMP("graphics/pokemon/herdier/overworld.4bpp");
+    const u32 gObjectEventPic_HerdierSurfing[] = INCBIN_COMP("graphics/pokemon/herdier/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Herdier[] = INCBIN_U16("graphics/pokemon/herdier/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Herdier[] = INCBIN_U16("graphics/pokemon/herdier/overworld_shiny.gbapal");
@@ -16154,6 +16322,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Stoutland[] = INCBIN_COMP("graphics/pokemon/stoutland/overworld.4bpp");
+    const u32 gObjectEventPic_StoutlandSurfing[] = INCBIN_COMP("graphics/pokemon/stoutland/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Stoutland[] = INCBIN_U16("graphics/pokemon/stoutland/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Stoutland[] = INCBIN_U16("graphics/pokemon/stoutland/overworld_shiny.gbapal");
@@ -16274,6 +16443,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Panpour[] = INCBIN_COMP("graphics/pokemon/panpour/overworld.4bpp");
+    const u32 gObjectEventPic_PanpourSurfing[] = INCBIN_COMP("graphics/pokemon/panpour/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Panpour[] = INCBIN_U16("graphics/pokemon/panpour/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Panpour[] = INCBIN_U16("graphics/pokemon/panpour/overworld_shiny.gbapal");
@@ -16290,6 +16460,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Simipour[] = INCBIN_COMP("graphics/pokemon/simipour/overworld.4bpp");
+    const u32 gObjectEventPic_SimipourSurfing[] = INCBIN_COMP("graphics/pokemon/simipour/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Simipour[] = INCBIN_U16("graphics/pokemon/simipour/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Simipour[] = INCBIN_U16("graphics/pokemon/simipour/overworld_shiny.gbapal");
@@ -16559,6 +16730,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Audino[] = INCBIN_COMP("graphics/pokemon/audino/overworld.4bpp");
+    const u32 gObjectEventPic_AudinoSurfing[] = INCBIN_COMP("graphics/pokemon/audino/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Audino[] = INCBIN_U16("graphics/pokemon/audino/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Audino[] = INCBIN_U16("graphics/pokemon/audino/overworld_shiny.gbapal");
@@ -16642,6 +16814,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Tympole[] = INCBIN_COMP("graphics/pokemon/tympole/overworld.4bpp");
+    const u32 gObjectEventPic_TympoleSurfing[] = INCBIN_COMP("graphics/pokemon/tympole/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Tympole[] = INCBIN_U16("graphics/pokemon/tympole/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Tympole[] = INCBIN_U16("graphics/pokemon/tympole/overworld_shiny.gbapal");
@@ -16658,6 +16831,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Palpitoad[] = INCBIN_COMP("graphics/pokemon/palpitoad/overworld.4bpp");
+    const u32 gObjectEventPic_PalpitoadSurfing[] = INCBIN_COMP("graphics/pokemon/palpitoad/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Palpitoad[] = INCBIN_U16("graphics/pokemon/palpitoad/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Palpitoad[] = INCBIN_U16("graphics/pokemon/palpitoad/overworld_shiny.gbapal");
@@ -16674,6 +16848,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Seismitoad[] = INCBIN_COMP("graphics/pokemon/seismitoad/overworld.4bpp");
+    const u32 gObjectEventPic_SeismitoadSurfing[] = INCBIN_COMP("graphics/pokemon/seismitoad/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Seismitoad[] = INCBIN_U16("graphics/pokemon/seismitoad/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Seismitoad[] = INCBIN_U16("graphics/pokemon/seismitoad/overworld_shiny.gbapal");
@@ -16919,6 +17094,8 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_BasculinRedStriped[] = INCBIN_COMP("graphics/pokemon/basculin/overworld.4bpp");
     const u32 gObjectEventPic_BasculinBlueStriped[] = INCBIN_COMP("graphics/pokemon/basculin/blue_striped/overworld.4bpp");
+    const u32 gObjectEventPic_BasculinRedStripedSurfing[] = INCBIN_COMP("graphics/pokemon/basculin/surfing.4bpp");
+    const u32 gObjectEventPic_BasculinBlueStripedSurfing[] = INCBIN_COMP("graphics/pokemon/basculin/blue_striped/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_BasculinRedStriped[] = INCBIN_U16("graphics/pokemon/basculin/overworld_normal.gbapal");
     const u16 gOverworldPalette_BasculinBlueStriped[] = INCBIN_U16("graphics/pokemon/basculin/blue_striped/overworld_normal.gbapal");
@@ -16936,6 +17113,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_BasculinWhiteStriped[] = INCBIN_COMP("graphics/pokemon/basculin/white_striped/overworld.4bpp");
+    const u32 gObjectEventPic_BasculinWhiteStripedSurfing[] = INCBIN_COMP("graphics/pokemon/basculin/white_striped/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_BasculinWhiteStriped[] = INCBIN_U16("graphics/pokemon/basculin/white_striped/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_BasculinWhiteStriped[] = INCBIN_U16("graphics/pokemon/basculin/white_striped/overworld_shiny.gbapal");
@@ -17288,6 +17466,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Tirtouga[] = INCBIN_COMP("graphics/pokemon/tirtouga/overworld.4bpp");
+    const u32 gObjectEventPic_TirtougaSurfing[] = INCBIN_COMP("graphics/pokemon/tirtouga/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Tirtouga[] = INCBIN_U16("graphics/pokemon/tirtouga/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Tirtouga[] = INCBIN_U16("graphics/pokemon/tirtouga/overworld_shiny.gbapal");
@@ -17304,6 +17483,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Carracosta[] = INCBIN_COMP("graphics/pokemon/carracosta/overworld.4bpp");
+    const u32 gObjectEventPic_CarracostaSurfing[] = INCBIN_COMP("graphics/pokemon/carracosta/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Carracosta[] = INCBIN_U16("graphics/pokemon/carracosta/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Carracosta[] = INCBIN_U16("graphics/pokemon/carracosta/overworld_shiny.gbapal");
@@ -17601,6 +17781,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Ducklett[] = INCBIN_COMP("graphics/pokemon/ducklett/overworld.4bpp");
+    const u32 gObjectEventPic_DucklettSurfing[] = INCBIN_COMP("graphics/pokemon/ducklett/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Ducklett[] = INCBIN_U16("graphics/pokemon/ducklett/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Ducklett[] = INCBIN_U16("graphics/pokemon/ducklett/overworld_shiny.gbapal");
@@ -17617,6 +17798,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Swanna[] = INCBIN_COMP("graphics/pokemon/swanna/overworld.4bpp");
+    const u32 gObjectEventPic_SwannaSurfing[] = INCBIN_COMP("graphics/pokemon/swanna/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Swanna[] = INCBIN_U16("graphics/pokemon/swanna/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Swanna[] = INCBIN_U16("graphics/pokemon/swanna/overworld_shiny.gbapal");
@@ -17856,6 +18038,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Frillish[] = INCBIN_COMP("graphics/pokemon/frillish/overworld.4bpp");
+    const u32 gObjectEventPic_FrillishSurfing[] = INCBIN_COMP("graphics/pokemon/frillish/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Frillish[] = INCBIN_U16("graphics/pokemon/frillish/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Frillish[] = INCBIN_U16("graphics/pokemon/frillish/overworld_shiny.gbapal");
@@ -17887,6 +18070,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Jellicent[] = INCBIN_COMP("graphics/pokemon/jellicent/overworld.4bpp");
+    const u32 gObjectEventPic_JellicentSurfing[] = INCBIN_COMP("graphics/pokemon/jellicent/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Jellicent[] = INCBIN_U16("graphics/pokemon/jellicent/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Jellicent[] = INCBIN_U16("graphics/pokemon/jellicent/overworld_shiny.gbapal");
@@ -17901,6 +18085,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonIcon_JellicentF[] = INCBIN_U8("graphics/pokemon/jellicent/iconf.4bpp");
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_JellicentF[] = INCBIN_COMP("graphics/pokemon/jellicent/overworldf.4bpp");
+    const u32 gObjectEventPic_JellicentSurfingF[] = INCBIN_COMP("graphics/pokemon/jellicent/surfingf.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_JellicentF[] = INCBIN_U16("graphics/pokemon/jellicent/overworld_normalf.gbapal");
     const u16 gShinyOverworldPalette_JellicentF[] = INCBIN_U16("graphics/pokemon/jellicent/overworld_shinyf.gbapal");
@@ -17920,6 +18105,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Alomomola[] = INCBIN_COMP("graphics/pokemon/alomomola/overworld.4bpp");
+    const u32 gObjectEventPic_AlomomolaSurfing[] = INCBIN_COMP("graphics/pokemon/alomomola/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Alomomola[] = INCBIN_U16("graphics/pokemon/alomomola/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Alomomola[] = INCBIN_U16("graphics/pokemon/alomomola/overworld_shiny.gbapal");
@@ -18190,6 +18376,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Axew[] = INCBIN_COMP("graphics/pokemon/axew/overworld.4bpp");
+    const u32 gObjectEventPic_AxewSurfing[] = INCBIN_COMP("graphics/pokemon/axew/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Axew[] = INCBIN_U16("graphics/pokemon/axew/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Axew[] = INCBIN_U16("graphics/pokemon/axew/overworld_shiny.gbapal");
@@ -18206,6 +18393,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Fraxure[] = INCBIN_COMP("graphics/pokemon/fraxure/overworld.4bpp");
+    const u32 gObjectEventPic_FraxureSurfing[] = INCBIN_COMP("graphics/pokemon/fraxure/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Fraxure[] = INCBIN_U16("graphics/pokemon/fraxure/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Fraxure[] = INCBIN_U16("graphics/pokemon/fraxure/overworld_shiny.gbapal");
@@ -18222,6 +18410,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Haxorus[] = INCBIN_COMP("graphics/pokemon/haxorus/overworld.4bpp");
+    const u32 gObjectEventPic_HaxorusSurfing[] = INCBIN_COMP("graphics/pokemon/haxorus/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Haxorus[] = INCBIN_U16("graphics/pokemon/haxorus/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Haxorus[] = INCBIN_U16("graphics/pokemon/haxorus/overworld_shiny.gbapal");
@@ -18240,6 +18429,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Cubchoo[] = INCBIN_COMP("graphics/pokemon/cubchoo/overworld.4bpp");
+    const u32 gObjectEventPic_CubchooSurfing[] = INCBIN_COMP("graphics/pokemon/cubchoo/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Cubchoo[] = INCBIN_U16("graphics/pokemon/cubchoo/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Cubchoo[] = INCBIN_U16("graphics/pokemon/cubchoo/overworld_shiny.gbapal");
@@ -18256,6 +18446,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Beartic[] = INCBIN_COMP("graphics/pokemon/beartic/overworld.4bpp");
+    const u32 gObjectEventPic_BearticSurfing[] = INCBIN_COMP("graphics/pokemon/beartic/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Beartic[] = INCBIN_U16("graphics/pokemon/beartic/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Beartic[] = INCBIN_U16("graphics/pokemon/beartic/overworld_shiny.gbapal");
@@ -18393,6 +18584,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Druddigon[] = INCBIN_COMP("graphics/pokemon/druddigon/overworld.4bpp");
+    const u32 gObjectEventPic_DruddigonSurfing[] = INCBIN_COMP("graphics/pokemon/druddigon/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Druddigon[] = INCBIN_U16("graphics/pokemon/druddigon/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Druddigon[] = INCBIN_U16("graphics/pokemon/druddigon/overworld_shiny.gbapal");
@@ -18498,6 +18690,7 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
     const u32 gObjectEventPic_Bouffalant[] = INCBIN_COMP("graphics/pokemon/bouffalant/overworld.4bpp");
+    const u32 gObjectEventPic_BouffalantSurfing[] = INCBIN_COMP("graphics/pokemon/bouffalant/surfing.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
     const u16 gOverworldPalette_Bouffalant[] = INCBIN_U16("graphics/pokemon/bouffalant/overworld_normal.gbapal");
     const u16 gShinyOverworldPalette_Bouffalant[] = INCBIN_U16("graphics/pokemon/bouffalant/overworld_shiny.gbapal");
