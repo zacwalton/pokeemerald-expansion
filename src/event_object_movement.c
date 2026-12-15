@@ -1789,9 +1789,12 @@ u8 TrySpawnObjectEventTemplate(const struct ObjectEventTemplate *objectEventTemp
     const struct SubspriteTable *subspriteTables = NULL;
     const struct ObjectEventTemplate objectEventTemplateLocal = TryGetObjectEventTemplateForOWE(objectEventTemplate);
     u16 graphicsId = objectEventTemplateLocal.graphicsId;
+    u16 movementState = 0;
+    if (MetatileBehavior_IsSurfableFishableWater(MapGridGetMetatileBehaviorAt(objectEventTemplateLocal.x + MAP_OFFSET, objectEventTemplateLocal.y + MAP_OFFSET)))
+        movementState = MOVEMENTSTATE_SURFING;
 
-    graphicsInfo = GetObjectEventGraphicsInfo(graphicsId, 0);
-    CopyObjectGraphicsInfoToSpriteTemplate_WithMovementType(graphicsId, objectEventTemplateLocal.movementType, &spriteTemplate, &subspriteTables, 0);
+    graphicsInfo = GetObjectEventGraphicsInfo(graphicsId, movementState);
+    CopyObjectGraphicsInfoToSpriteTemplate_WithMovementType(graphicsId, objectEventTemplateLocal.movementType, &spriteTemplate, &subspriteTables, movementState);
     spriteFrameImage.size = graphicsInfo->size;
     spriteTemplate.images = &spriteFrameImage;
     objectEventId = TrySetupObjectEventSprite(&objectEventTemplateLocal, &spriteTemplate, mapNum, mapGroup, cameraX, cameraY);
@@ -2921,9 +2924,14 @@ static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)
     }
 
     objectEvent = &gObjectEvents[objectEventId];
+    u16 movementState = 0;
+
+    if (MetatileBehavior_IsSurfableFishableWater(MapGridGetMetatileBehaviorAt(objectEvent->currentCoords.x, objectEvent->currentCoords.y)))
+        movementState = MOVEMENTSTATE_SURFING;
+    
     subspriteTables = NULL;
-    graphicsInfo = GetObjectEventGraphicsInfo(objectEvent->graphicsId, 0);
-    CopyObjectGraphicsInfoToSpriteTemplate_WithMovementType(objectEvent->graphicsId, objectEvent->movementType, &spriteTemplate, &subspriteTables, 0);
+    graphicsInfo = GetObjectEventGraphicsInfo(objectEvent->graphicsId, movementState);
+    CopyObjectGraphicsInfoToSpriteTemplate_WithMovementType(objectEvent->graphicsId, objectEvent->movementType, &spriteTemplate, &subspriteTables, movementState);
     spriteFrameImage.size = graphicsInfo->size;
     spriteTemplate.images = &spriteFrameImage;
 
