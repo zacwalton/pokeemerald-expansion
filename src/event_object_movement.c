@@ -1790,7 +1790,8 @@ u8 TrySpawnObjectEventTemplate(const struct ObjectEventTemplate *objectEventTemp
     const struct ObjectEventTemplate objectEventTemplateLocal = TryGetObjectEventTemplateForOWE(objectEventTemplate);
     u16 graphicsId = objectEventTemplateLocal.graphicsId;
     u16 movementState = 0;
-    if (MetatileBehavior_IsSurfableFishableWater(MapGridGetMetatileBehaviorAt(objectEventTemplateLocal.x + MAP_OFFSET, objectEventTemplateLocal.y + MAP_OFFSET)))
+    u32 metatileBehavior = MapGridGetMetatileBehaviorAt(objectEventTemplateLocal.x + MAP_OFFSET, objectEventTemplateLocal.y + MAP_OFFSET);
+    if (MetatileBehavior_IsSurfableFishableWater(metatileBehavior) && !(MetatileBehavior_IsWaterEdge(metatileBehavior)))
         movementState = MOVEMENTSTATE_SURFING;
 
     graphicsInfo = GetObjectEventGraphicsInfo(graphicsId, movementState);
@@ -2925,8 +2926,9 @@ static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)
 
     objectEvent = &gObjectEvents[objectEventId];
     u16 movementState = 0;
+    u32 metatileBehavior = MapGridGetMetatileBehaviorAt(objectEvent->currentCoords.x, objectEvent->currentCoords.y);
 
-    if (MetatileBehavior_IsSurfableFishableWater(MapGridGetMetatileBehaviorAt(objectEvent->currentCoords.x, objectEvent->currentCoords.y)))
+    if (MetatileBehavior_IsSurfableFishableWater(metatileBehavior) && !(MetatileBehavior_IsWaterEdge(metatileBehavior)))
         movementState = MOVEMENTSTATE_SURFING;
     
     subspriteTables = NULL;
@@ -3062,10 +3064,10 @@ static void ObjectEventSetGraphics(struct ObjectEvent *objectEvent, const struct
         CameraObjectReset();
 }
 
-void ObjectEventSetGraphicsId(struct ObjectEvent *objectEvent, u16 graphicsId)
+void ObjectEventSetGraphicsId(struct ObjectEvent *objectEvent, u16 graphicsId, u16 movementState)
 {
     objectEvent->graphicsId = graphicsId;
-    ObjectEventSetGraphics(objectEvent, GetObjectEventGraphicsInfo(graphicsId, 0));
+    ObjectEventSetGraphics(objectEvent, GetObjectEventGraphicsInfo(graphicsId, movementState));
     objectEvent->graphicsId = graphicsId;
 }
 
@@ -3074,7 +3076,7 @@ void ObjectEventSetGraphicsIdByLocalIdAndMap(u8 localId, u8 mapNum, u8 mapGroup,
     u8 objectEventId;
 
     if (!TryGetObjectEventIdByLocalIdAndMap(localId, mapNum, mapGroup, &objectEventId))
-        ObjectEventSetGraphicsId(&gObjectEvents[objectEventId], graphicsId);
+        ObjectEventSetGraphicsId(&gObjectEvents[objectEventId], graphicsId, 0);
 }
 
 void ObjectEventTurn(struct ObjectEvent *objectEvent, u8 direction)
@@ -7708,7 +7710,7 @@ static void ObjectEventSetPokeballGfx(struct ObjectEvent *objEvent)
         }
     }
     #endif //OW_FOLLOWERS_POKEBALLS
-    ObjectEventSetGraphicsId(objEvent, OBJ_EVENT_GFX_POKE_BALL);
+    ObjectEventSetGraphicsId(objEvent, OBJ_EVENT_GFX_POKE_BALL, 0);
 }
 
 #define sDuration   data[3]
@@ -11906,7 +11908,18 @@ bool8 MovementType_OverworldWildEncounter_WanderAround_Step4(struct ObjectEvent 
 
 bool8 MovementType_OverworldWildEncounter_WanderAround_Step5(struct ObjectEvent *objectEvent, struct Sprite *sprite)
 {
+    s16 x = objectEvent->currentCoords.x;
+    s16 y = objectEvent->currentCoords.y;
+    MoveCoords(objectEvent->movementDirection, &x, &y);
+
     ObjectEventSetSingleMovement(objectEvent, sprite, GetOWEWalkMovementActionInDirectionWithSpeed(objectEvent->movementDirection, OWE_GetIdleSpeedFromSpecies(OW_SPECIES(objectEvent))));
+    
+    u16 movementState = 0;
+    u32 metatileBehavior = MapGridGetMetatileBehaviorAt(x, y);
+    if (MetatileBehavior_IsSurfableFishableWater(metatileBehavior) && !(MetatileBehavior_IsWaterEdge(metatileBehavior)))
+        movementState = MOVEMENTSTATE_SURFING;
+    ObjectEventSetGraphicsId(objectEvent, objectEvent->graphicsId, movementState);
+
     objectEvent->singleMovementActive = TRUE;
     sprite->sTypeFuncId = 6;
     return TRUE;

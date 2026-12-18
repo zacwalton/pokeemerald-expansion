@@ -139,6 +139,8 @@ static const u8 sTileBitAttributes[NUM_METATILE_BEHAVIORS] =
     [MB_LONG_GRASS_GREEN]                   = TILE_FLAG_UNUSED,
     [MB_LONG_GRASS_STRAW]                   = TILE_FLAG_UNUSED,
     [MB_TALL_GRASS_GREEN]                   = TILE_FLAG_UNUSED,
+    [MB_POND_WATER_EDGE]                    = TILE_FLAG_UNUSED | TILE_FLAG_SURFABLE | TILE_FLAG_HAS_ENCOUNTERS,
+    [MB_OCEAN_WATER_EDGE]                   = TILE_FLAG_UNUSED | TILE_FLAG_SURFABLE | TILE_FLAG_HAS_ENCOUNTERS,
 };
 
 bool8 MetatileBehavior_IsATile(u8 metatileBehavior)
@@ -1191,7 +1193,9 @@ bool8 MetatileBehavior_IsSurfableFishableWater(u8 metatileBehavior)
      || (metatileBehavior == MB_EASTWARD_CURRENT
       || metatileBehavior == MB_WESTWARD_CURRENT
       || metatileBehavior == MB_NORTHWARD_CURRENT
-      || metatileBehavior == MB_SOUTHWARD_CURRENT))
+      || metatileBehavior == MB_SOUTHWARD_CURRENT
+      || metatileBehavior == MB_POND_WATER_EDGE
+      || metatileBehavior == MB_OCEAN_WATER_EDGE))
         return TRUE;
     else
         return FALSE;
@@ -1200,7 +1204,8 @@ bool8 MetatileBehavior_IsSurfableFishableWater(u8 metatileBehavior)
 bool8 MetatileBehavior_IsFreshWater(u8 metatileBehavior)
 {
     if (metatileBehavior == MB_POND_WATER
-     || metatileBehavior == MB_SOOTOPOLIS_DEEP_WATER)
+     || metatileBehavior == MB_SOOTOPOLIS_DEEP_WATER
+      || metatileBehavior == MB_POND_WATER_EDGE)
         return TRUE;
     else
         return FALSE;
@@ -1611,6 +1616,15 @@ bool8 MetatileBehavior_IsLava(u8 metatileBehavior)
 bool8 MetatileBehavior_IsSludge(u8 metatileBehavior)
 {
     if (metatileBehavior == MB_SLUDGE)
+        return TRUE;
+    else
+        return FALSE;
+}
+
+bool8 MetatileBehavior_IsWaterEdge(u8 metatileBehavior)
+{
+    if (metatileBehavior == MB_POND_WATER_EDGE
+      || metatileBehavior == MB_OCEAN_WATER_EDGE)
         return TRUE;
     else
         return FALSE;

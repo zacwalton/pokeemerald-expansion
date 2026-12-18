@@ -171,5 +171,6 @@ bool8 MetatileBehavior_IsSidewaysStairsRightSideAny(u8 metatileBehavior);
 bool8 MetatileBehavior_IsSidewaysStairsLeftSideAny(u8 metatileBehavior);
 bool8 MetatileBehavior_IsLava(u8);
 bool8 MetatileBehavior_IsSludge(u8);
+bool8 MetatileBehavior_IsWaterEdge(u8 metatileBehavior);
 
 #endif // GUARD_METATILE_BEHAVIOR_H

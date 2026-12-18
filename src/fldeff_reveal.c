@@ -92,6 +92,6 @@ void RevealMimikyuSetBustedObjectEvent(void)
     u8 objEventId;
     objEventId = VarGet(VAR_0x8007);
 
-    ObjectEventSetGraphicsId(&gObjectEvents[objEventId], OBJ_EVENT_GFX_SPECIES(MIMIKYU_BUSTED));
+    ObjectEventSetGraphicsId(&gObjectEvents[objEventId], OBJ_EVENT_GFX_SPECIES(MIMIKYU_BUSTED), 0);
 }
 

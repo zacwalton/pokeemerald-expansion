@@ -2285,7 +2285,7 @@ void Task_DoReturnToFieldFishTreasure(u8 taskId)
             TaskState = FISHTASK_STOP_FIELD_MOVE_ANIM;
             break;
         case FISHTASK_STOP_FIELD_MOVE_ANIM:
-            ObjectEventSetGraphicsId(&gObjectEvents[gPlayerAvatar.objectEventId], taskData.tPlayerGFXId);
+            ObjectEventSetGraphicsId(&gObjectEvents[gPlayerAvatar.objectEventId], taskData.tPlayerGFXId, 0);
             if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING) || !RoomForItem)
                 ResetPlayerAvatar(taskData.tPlayerGFXId);
             else
