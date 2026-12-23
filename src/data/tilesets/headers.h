@@ -1094,3 +1094,14 @@ const struct Tileset gTileset_Hoenn_Spring =
     .metatileAttributes = gMetatileAttributes_Hoenn_Spring,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_MauvilleCityInterior =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_MauvilleCityInterior,
+    .palettes = gTilesetPalettes_MauvilleCityInterior,
+    .metatiles = gMetatiles_MauvilleCityInterior,
+    .metatileAttributes = gMetatileAttributes_MauvilleCityInterior,
+    .callback = NULL,
+};

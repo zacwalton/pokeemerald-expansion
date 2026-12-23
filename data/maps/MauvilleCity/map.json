@@ -241,6 +241,62 @@
       "elevation": 0,
       "dest_map": "MAP_MAUVILLE_CITY_HOUSE2",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 25,
+      "y": 10,
+      "elevation": 0,
+      "dest_map": "MAP_MAUVILLE_CITY_INTERIOR_1F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 26,
+      "y": 10,
+      "elevation": 0,
+      "dest_map": "MAP_MAUVILLE_CITY_INTERIOR_1F",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 25,
+      "y": 45,
+      "elevation": 0,
+      "dest_map": "MAP_MAUVILLE_CITY_INTERIOR_1F",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 26,
+      "y": 45,
+      "elevation": 0,
+      "dest_map": "MAP_MAUVILLE_CITY_INTERIOR_1F",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 7,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_MAUVILLE_CITY_INTERIOR_1F",
+      "dest_warp_id": "4"
+    },
+    {
+      "x": 7,
+      "y": 28,
+      "elevation": 0,
+      "dest_map": "MAP_MAUVILLE_CITY_INTERIOR_1F",
+      "dest_warp_id": "5"
+    },
+    {
+      "x": 44,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_MAUVILLE_CITY_INTERIOR_1F",
+      "dest_warp_id": "6"
+    },
+    {
+      "x": 44,
+      "y": 28,
+      "elevation": 0,
+      "dest_map": "MAP_MAUVILLE_CITY_INTERIOR_1F",
+      "dest_warp_id": "7"
     }
   ],
   "coord_events": [],

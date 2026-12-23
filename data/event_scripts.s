@@ -1316,3 +1316,5 @@ EventScript_VsSeekerChargingDone::
 	.include "data/maps/OldManor/scripts.inc"
 
 	.include "data/maps/SeaMauville_Deck/scripts.inc"
+
+	.include "data/maps/MauvilleCity_Interior_1F/scripts.inc"

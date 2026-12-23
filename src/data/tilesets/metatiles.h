@@ -279,3 +279,6 @@ const u16 gMetatileAttributes_Sewer[] = INCBIN_U16("data/tilesets/secondary/sewe
 
 const u16 gMetatiles_Hoenn_Spring[] = INCBIN_U16("data/tilesets/primary/hoenn_spring/metatiles.bin");
 const u16 gMetatileAttributes_Hoenn_Spring[] = INCBIN_U16("data/tilesets/primary/hoenn_spring/metatile_attributes.bin");
+
+const u16 gMetatiles_MauvilleCityInterior[] = INCBIN_U16("data/tilesets/secondary/mauville_city_interior/metatiles.bin");
+const u16 gMetatileAttributes_MauvilleCityInterior[] = INCBIN_U16("data/tilesets/secondary/mauville_city_interior/metatile_attributes.bin");

@@ -5190,6 +5190,16 @@
       "secondary_tileset": "gTileset_Dewford_Summer",
       "border_filepath": "data/layouts/SeaMauville_Deck/border.bin",
       "blockdata_filepath": "data/layouts/SeaMauville_Deck/map.bin"
+    },
+    {
+      "id": "LAYOUT_MAUVILLE_CITY_INTERIOR_1F",
+      "name": "MauvilleCity_Interior_1F_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_MauvilleCityInterior",
+      "border_filepath": "data/layouts/MauvilleCity_Interior_1F/border.bin",
+      "blockdata_filepath": "data/layouts/MauvilleCity_Interior_1F/map.bin"
     }
   ]
 }
