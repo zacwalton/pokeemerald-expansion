@@ -189,6 +189,7 @@
 #define FRIENDSHIP_EVENT_WALKING_HATE      	10 //ZETA- walking when uncomfortable
 #define FRIENDSHIP_EVENT_MEGA_EVOLVE    	11 //ZETA- Mega evolving
 #define FRIENDSHIP_EVENT_WIN_BATTLE     	12 //ZETA- winning a battle
+#define FRIENDSHIP_EVENT_MASSAGE            13
 
 // Constants for GetLeadMonFriendshipScore
 #define FRIENDSHIP_NONE        0

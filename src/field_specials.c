@@ -4461,3 +4461,9 @@ void DoRivalNamingScreen(void)
 {
     DoNamingScreen(NAMING_SCREEN_RIVAL, gSaveBlock1Ptr->rivalName, 0, 0, 0, CB2_ReturnToFieldContinueScript);
 }
+
+void DailyMassageServices(void)
+{
+    AdjustFriendship(&gPlayerParty[gSpecialVar_0x8004], FRIENDSHIP_EVENT_MASSAGE);
+    FlagSet(FLAG_DAILY_MASSAGE);
+}

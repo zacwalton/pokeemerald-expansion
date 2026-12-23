@@ -941,6 +941,7 @@ static const s8 sFriendshipEventModifiers[][3] =
     [FRIENDSHIP_EVENT_WALKING_HATE]    		= {-3, -2, -1},
     [FRIENDSHIP_EVENT_MEGA_EVOLVE]     		= {-10, -5, -2},
     [FRIENDSHIP_EVENT_WIN_BATTLE]     		= {1, 1, 1},
+    [FRIENDSHIP_EVENT_MASSAGE]              = { 15,  10,  5 },
 };
 
 #define HM_MOVES_END 0xFFFF

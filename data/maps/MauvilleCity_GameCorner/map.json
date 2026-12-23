@@ -176,15 +176,15 @@
       "x": 11,
       "y": 10,
       "elevation": 3,
-      "dest_map": "MAP_MAUVILLE_CITY",
-      "dest_warp_id": "5"
+      "dest_map": "MAP_MAUVILLE_CITY_INTERIOR_1F",
+      "dest_warp_id": "8"
     },
     {
       "x": 12,
       "y": 10,
       "elevation": 3,
-      "dest_map": "MAP_MAUVILLE_CITY",
-      "dest_warp_id": "5"
+      "dest_map": "MAP_MAUVILLE_CITY_INTERIOR_1F",
+      "dest_warp_id": "8"
     }
   ],
   "coord_events": [],

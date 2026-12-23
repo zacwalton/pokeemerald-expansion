@@ -579,3 +579,4 @@ gSpecials::
 	def_special CutWildEncounter
 	def_special DouseWildEncounter
 	def_special DoRivalNamingScreen
+	def_special DailyMassageServices
