@@ -5196,7 +5196,7 @@
       "name": "MauvilleCity_Interior_1F_Layout",
       "width": 80,
       "height": 80,
-      "primary_tileset": "gTileset_Building",
+      "primary_tileset": "gTileset_Hoenn_Summer",
       "secondary_tileset": "gTileset_MauvilleCityInterior",
       "border_filepath": "data/layouts/MauvilleCity_Interior_1F/border.bin",
       "blockdata_filepath": "data/layouts/MauvilleCity_Interior_1F/map.bin"
