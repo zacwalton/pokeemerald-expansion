@@ -16,8 +16,7 @@ EventScript_CutTreeCommon:
 	dofieldeffect FLDEFF_USE_CUT_ON_TREE
 	waitstate
 EventScript_CutTreeDown:: @ fallthrough
-	applymovement VAR_LAST_TALKED, Movement_CutTreeDown
-	waitmovement 0
+	applywaitmovement VAR_LAST_TALKED, Movement_CutTreeDown
 	removeobject VAR_LAST_TALKED
 	releaseall
 	end
@@ -76,8 +75,7 @@ EventScript_RockSmashCommon:
 	dofieldeffect FLDEFF_USE_ROCK_SMASH
 	waitstate
 EventScript_SmashRock:: @ fallthrough
-	applymovement VAR_LAST_TALKED, Movement_SmashRock
-	waitmovement 0
+	applywaitmovement VAR_LAST_TALKED, Movement_SmashRock
 	removeobject VAR_LAST_TALKED
 	specialvar VAR_RESULT, TryUpdateRusturfTunnelState
 	goto_if_eq VAR_RESULT, TRUE, EventScript_EndSmash
